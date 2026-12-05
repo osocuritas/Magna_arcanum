@@ -1,0 +1,105 @@
+.rules-layout {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 230px minmax(300px, 1fr) minmax(240px, 360px);
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.seal-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  overflow: auto;
+  min-height: 0;
+}
+
+.rules-form, .rules-side, .rules-preview { min-height: 0; overflow: auto; }
+.rules-preview {
+  container-type: size;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: center;
+  position: relative;
+}
+.rules-preview .scaled-frame.contain {
+  width: 100cqw;
+  height: calc(100cqh - 2.5rem);
+}
+.usage-link {
+  border: 0;
+  background: transparent;
+  color: var(--parchment);
+  text-decoration: underline;
+  text-underline-offset: 0.18rem;
+}
+@container (max-width: 280px) {
+  .rules-preview .usage { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+}
+.usage { margin: 0; color: var(--muted); text-align: center; }
+.rules-note { margin: 0; }
+
+.box-editor { width: 100%; }
+.box-stage {
+  position: relative;
+  width: 100%;
+  background: #100d0a;
+  border-radius: 12px;
+  overflow: hidden;
+  touch-action: none;
+}
+.box-stage img { pointer-events: none; }
+.edit-box {
+  position: absolute;
+  border: 1px dashed var(--parchment);
+  color: var(--parchment);
+  background: rgb(23 18 14 / 0.2);
+}
+.edit-box.is-on { border-style: solid; border-color: var(--accent); }
+.edit-box small {
+  position: absolute;
+  left: 0;
+  top: -1.15rem;
+  font-size: 0.72rem;
+  background: var(--ink-0);
+  padding: 0 0.25rem;
+  border-radius: 4px;
+}
+.edit-box i {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: var(--brass);
+  border-radius: 2px;
+}
+.edit-box i.nw { left: -4px; top: -4px; cursor: nwse-resize; }
+.edit-box i.ne { right: -4px; top: -4px; cursor: nesw-resize; }
+.edit-box i.sw { left: -4px; bottom: -4px; cursor: nesw-resize; }
+.edit-box i.se { right: -4px; bottom: -4px; cursor: nwse-resize; }
+.clip-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0;
+  border-top: 2px solid var(--brass);
+  cursor: ns-resize;
+}
+.clip-line b {
+  position: absolute;
+  right: 0.4rem;
+  top: 0.25rem;
+  font-weight: 500;
+  font-size: 0.75rem;
+  color: var(--parchment);
+  background: var(--brass);
+  border-radius: 999px;
+  padding: 0.05rem 0.4rem;
+}
+
+.entity-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+.orphan-label { margin: 0.6rem 0 0.2rem; font-size: 0.78rem; color: var(--muted); }

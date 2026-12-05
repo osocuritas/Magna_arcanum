@@ -1,0 +1,76 @@
+@keyframes card-flash {
+  0% { box-shadow: 0 22px 50px rgb(0 0 0 / 0.55); }
+  35% { box-shadow: 0 0 0 3px var(--domain), 0 0 28px color-mix(in srgb, var(--domain) 80%, transparent); }
+  100% { box-shadow: 0 22px 50px rgb(0 0 0 / 0.55); }
+}
+
+@keyframes card-deal {
+  from { opacity: 0; transform: translateY(-24px) rotate(-2.5deg) scale(0.94); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes card-ash {
+  to { opacity: 0; filter: grayscale(0.4) blur(5px); transform: translateY(10px) scale(0.97); }
+}
+
+@keyframes seal-stamp {
+  0% { transform: scale(1.28); filter: brightness(1.7); }
+  100% { transform: none; filter: none; }
+}
+
+@keyframes rune-pulse {
+  0%, 100% { opacity: 0.28; }
+  45% { opacity: 0.72; }
+}
+
+@keyframes rune-turn {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes ember-rise {
+  to { transform: translate(var(--drift, 0px), -48px) scale(0.6); opacity: 0; }
+}
+
+.motion-stamp { animation: seal-stamp 280ms ease-out; }
+.motion-pulse { animation: rune-pulse 380ms ease-out; }
+.motion-deal { animation: card-deal 300ms ease-out; }
+.motion-ash { animation: card-ash 300ms ease-in forwards; }
+.rune-circle { animation: rune-turn 150s linear infinite; }
+
+.ember {
+  position: fixed;
+  width: 5px;
+  height: 5px;
+  border-radius: 99px;
+  background: #e7a15a;
+  box-shadow: 0 0 8px #e7a15a;
+  pointer-events: none;
+  z-index: 80;
+  animation: ember-rise 380ms ease-out forwards;
+}
+
+[data-sober="true"] .rune-circle { animation: none; }
+[data-sober="true"] .rune-circle.motion-pulse { animation: rune-pulse 120ms ease-out; }
+[data-sober="true"] .card-table::after,
+[data-sober="true"] .thumb::after,
+[data-sober="true"] .ember,
+[data-sober="true"] .card-back.is-turning { animation: none !important; }
+[data-sober="true"] .motion-stamp,
+[data-sober="true"] .motion-deal,
+[data-sober="true"] .motion-ash,
+[data-sober="true"] .field-pulse {
+  animation-duration: 120ms !important;
+}
+[data-sober="true"] .thumb:hover { transform: none; }
+[data-sober="true"] .thumb::after,
+[data-sober="true"] .card-table::after { opacity: 0 !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-stamp, .motion-pulse, .motion-deal, .motion-ash, .ember, .rune-circle { animation: none !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

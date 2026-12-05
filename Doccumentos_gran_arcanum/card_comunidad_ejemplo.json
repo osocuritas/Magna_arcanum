@@ -1,0 +1,44 @@
+{
+  "id": "4ceede81-9d73-4d70-8df9-e867d2fc42c4",
+  "name": "Rohita",
+  "folderId": "a10395a6-57a1-4ce6-a57a-8cae08c3b04d",
+  "typeId": "22222222-2222-4222-8222-222222222202",
+  "domainId": null,
+  "classId": null,
+  "bannerNumber": null,
+  "stressCost": null,
+  "separatorTop": 453.1787634408602,
+  "bodyFontSize": 26,
+  "secondText": "",
+  "image": {
+    "file": "image.png",
+    "scale": 0.778688,
+    "offsetX": 16.54920821293321,
+    "offsetY": -295.99306539811465
+  },
+  "blocks": [
+    {
+      "type": "feature",
+      "title": "Inspiración",
+      "body": [
+        {
+          "text": "Una vez por sesión puedes inspirar a un aliado para otorgarle +2 a una tirada de habilidad.",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "title": "Danza",
+      "body": [
+        {
+          "text": "Obtienes +1 a la esquiva.",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-01T11:58:58.577Z"
+}

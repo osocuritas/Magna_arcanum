@@ -1,0 +1,33 @@
+{
+  "id": "6f7291a3-e025-4bf1-9c70-1c0808bf0547",
+  "name": "Marked for Death",
+  "folderId": "485058e6-c9c0-4498-99b6-da0d73c0bd4b",
+  "typeId": "22222222-2222-4222-8222-222222222204",
+  "domainId": null,
+  "classId": "447a7cf5-7e78-49e2-8a65-97649b48f895",
+  "bannerNumber": null,
+  "stressCost": null,
+  "separatorTop": 486.46,
+  "bodyFontSize": 26,
+  "secondText": "",
+  "image": {
+    "file": null,
+    "scale": 1,
+    "offsetX": 0,
+    "offsetY": 0
+  },
+  "blocks": [
+    {
+      "type": "feature",
+      "title": "",
+      "body": [
+        {
+          "text": "On a successful weapon attack, you can mark a Stress to make the target Marked for Death. When you deal damage to a target you’ve Marked for Death, add a number of d4s equal to your tier to the damage roll. You can have only one adversary Marked for Death at a time. This condition lasts until you take a rest, the current adversary Marked for Death is defeated, or the GM spends a number of Fear equal to your tier to clear it.",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-02T08:53:22.453Z"
+}

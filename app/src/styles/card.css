@@ -1,0 +1,164 @@
+.card-face {
+  position: relative;
+  width: 742px;
+  height: 1039px;
+  background: #fff;
+  color: #1a1a1a;
+  overflow: hidden;
+  border-radius: 40px;
+}
+
+.card-face .piece, .card-face .layer, .card-photo img, .fit-slot, .logo-slot, .cost-mark, .card-title, .card-body, .usage-marks {
+  position: absolute;
+}
+
+.card-photo { position: absolute; left: 0; top: 0; width: 742px; overflow: hidden; }
+.card-photo img { position: absolute; max-width: none; }
+.card-face .layer { inset: 0; width: 742px; height: 1039px; pointer-events: none; }
+.card-face.is-interactive .border-hit { pointer-events: stroke; }
+
+.card-title, .fit-slot, .cost-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 700;
+  line-height: 1;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.logo-slot svg { display: block; }
+.cost-mark { gap: 2px; pointer-events: none; }
+.cost-mark img { width: auto; }
+.card-body { overflow: hidden; line-height: 1.25; }
+
+.card-heading {
+  margin: 0 0 20px;
+  font-family: inherit;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.05;
+  text-align: center;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+}
+
+.card-block { margin: 0 0 10px; }
+.feature-name { font-weight: 700; }
+.card-body ul { margin: 0 0 10px; padding-left: 1.15em; }
+.card-body li { margin: 0; }
+
+.card-face.is-interactive { cursor: grab; }
+.card-face.is-interactive.is-dragging { cursor: grabbing; }
+
+.card-face [data-zone].is-hot {
+  outline: 4px solid var(--domain);
+  outline-offset: 3px;
+  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--domain) 70%, transparent));
+  transition: outline-color 160ms ease, filter 160ms ease;
+}
+
+.card-face [data-zone].is-warm {
+  filter: drop-shadow(0 0 8px color-mix(in srgb, var(--domain) 45%, transparent));
+  transition: filter 160ms ease;
+}
+
+.zone-hit { position: absolute; border-radius: 99px; }
+
+.weapon-strip {
+  position: absolute;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: #fff;
+  border-top: 2px solid;
+  z-index: 2;
+}
+.weapon-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px 8px;
+  text-align: center;
+}
+.weapon-cell + .weapon-cell { box-shadow: inset 1px 0 0 rgb(26 26 26 / 0.14); }
+.weapon-label {
+  color: #6e6458;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+.weapon-value {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.08;
+  overflow-wrap: break-word;
+}
+.card-face.is-interactive .weapon-strip { cursor: pointer; }
+
+.armor-strip {
+  position: absolute;
+  display: grid;
+  grid-template-columns: 1.15fr 0.7fr 1.35fr 0.7fr 1.35fr;
+  background: #111;
+  color: #fff;
+  border-top: 2px solid;
+  z-index: 2;
+}
+.armor-label, .armor-value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 8px 6px;
+  text-align: center;
+  line-height: 1.05;
+}
+.armor-label {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.armor-value {
+  font-size: 40px;
+  font-weight: 700;
+}
+.armor-label + .armor-value,
+.armor-value + .armor-label { box-shadow: inset 1px 0 0 rgb(255 255 255 / 0.18); }
+.card-face.is-interactive .armor-strip { cursor: pointer; }
+
+.usage-marks { overflow: visible; }
+.usage-marks svg { display: block; overflow: visible; }
+.card-face.is-interactive .usage-marks { cursor: pointer; }
+
+.scaled-frame { width: 100%; }
+.scaled-frame.contain { display: flex; justify-content: center; align-items: flex-start; overflow: hidden; }
+.scaled-frame.is-tilting { perspective: 1400px; }
+.scaled-card { position: relative; flex: none; }
+.scaled-card > div { position: absolute; top: 0; left: 0; }
+.scaled-card.is-tilting {
+  overflow: hidden;
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transform-origin: center;
+  transition: transform 220ms ease-out;
+}
+.scaled-card.is-tilting.is-leaning { transition-duration: 70ms; }
+.scaled-card.is-tilting::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease-out;
+  background: radial-gradient(circle at var(--shine-x, 50%) var(--shine-y, 30%), rgb(255 244 214 / 0.22), transparent 42%);
+}
+.scaled-card.is-tilting.is-leaning::after { opacity: 1; }
+.export-host { position: fixed; left: -2000px; top: 0; }

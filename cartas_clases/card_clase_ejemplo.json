@@ -1,0 +1,55 @@
+{
+  "id": "7598e865-5d32-4571-8380-8b3ed3d3e9f3",
+  "name": "Gremio de los Verdugos copia",
+  "folderId": "485058e6-c9c0-4498-99b6-da0d73c0bd4b",
+  "typeId": "22222222-2222-4222-8222-222222222204",
+  "domainId": null,
+  "classId": "447a7cf5-7e78-49e2-8a65-97649b48f895",
+  "bannerNumber": null,
+  "stressCost": null,
+  "separatorTop": 486.46,
+  "bodyFontSize": 26,
+  "secondText": "",
+  "image": {
+    "file": null,
+    "scale": 1,
+    "offsetX": 0,
+    "offsetY": 0
+  },
+  "blocks": [
+    {
+      "type": "feature",
+      "title": "Habilidades de Iniciado",
+      "body": [
+        {
+          "text": "",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "title": "First Strike",
+      "body": [
+        {
+          "text": "The first time in a scene you succeed on an attack, you deal double damage.",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "title": "Ambush",
+      "body": [
+        {
+          "text": "Your “Marked for Death” feature uses d6s instead of d4s.",
+          "bold": false,
+          "italic": false
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-02T08:52:39.518Z"
+}

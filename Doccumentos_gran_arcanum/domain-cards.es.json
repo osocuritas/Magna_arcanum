@@ -1,0 +1,2214 @@
+{
+  "locale": "es",
+  "source": "https://daggerheart.org/reference/all-domain-cards",
+  "sourceFile": "domain-cards.json",
+  "glossary": "Doccumentos_gran_arcanum/glosario_daggerheart_es.md",
+  "retrievedAt": "2026-11-30",
+  "license": "El texto de estas cartas corresponde al Daggerheart System Reference Document 2.0, Public Game Content bajo la Darrington Press Community Gaming License. © Critical Role, LLC. https://www.daggerheart.com/srd/ https://darringtonpress.com/license/",
+  "count": 210,
+  "decisions": {
+    "domains": {
+      "Arcana": "Arcano",
+      "Blade": "Filos",
+      "Bone": "Marcial",
+      "Codex": "Códice",
+      "Grace": "Encanto",
+      "Midnight": "Sombras",
+      "Sage": "Naturaleza",
+      "Splendor": "Esplendor",
+      "Valor": "Valor",
+      "Dread": "Miedo"
+    },
+    "types": {
+      "Spell": "Hechizo",
+      "Ability": "Habilidad",
+      "Grimoire": "Grimorio"
+    },
+    "terms": {
+      "Hope": "Esperanza",
+      "Fear": "Miedo",
+      "Stress": "Estrés",
+      "Hit Points": "heridas, tanto al marcarlas como al limpiarlas",
+      "Armor Slots": "puntos de armadura",
+      "Armor Score": "valor de armadura",
+      "Evasion": "Evasión",
+      "Proficiency": "Competencia",
+      "Proficiency Die": "dado de competencia",
+      "Spellcast Roll": "tirada de hechizos",
+      "Spellcast trait": "rasgo de hechizos",
+      "Trait": "rasgo",
+      "Ability": "Habilidad",
+      "Feature": "capacidad",
+      "Mark": "marcar",
+      "Clear": "limpiar",
+      "Spend": "gastar",
+      "Gain": "obtener",
+      "Remove": "retirar",
+      "Hope Die": "dado de Esperanza",
+      "Fear Die": "dado de Miedo",
+      "Action Roll": "tirada de acción",
+      "Attack Roll": "tirada de ataque",
+      "Reaction Roll": "tirada de reacción",
+      "Damage Roll": "tirada de daño",
+      "Melee": "cuerpo a cuerpo",
+      "Very Close": "muy cerca",
+      "Close": "cerca",
+      "Far": "lejos",
+      "Very Far": "muy lejos",
+      "line of sight": "línea de visión",
+      "Loadout": "preparación",
+      "Vault": "reserva",
+      "Token": "ficha",
+      "Recall Cost": "coste de recuperación",
+      "GM": "DM",
+      "GM's Fear pool": "reserva de Miedo del DM",
+      "Death Move": "movimiento de muerte",
+      "downtime move": "acción de descanso",
+      "Countdown": "cuenta atrás",
+      "spotlight": "foco",
+      "Help an Ally": "Ayudar a un aliado",
+      "Tag Team Roll": "tirada de equipo",
+      "Tend to Wounds": "Atender heridas",
+      "physical damage": "daño físico",
+      "magic damage": "daño mágico",
+      "Severe damage": "daño grave",
+      "Major damage": "daño mayor",
+      "Minor damage": "daño menor",
+      "damage thresholds": "umbrales de daño",
+      "Tier": "Grado",
+      "PCs": "PJ",
+      "OnFire": "Ardiendo",
+      "Cloaked": "Oculto",
+      "Hidden": "Escondido",
+      "Asleep": "Dormido",
+      "Vulnerable": "Vulnerable",
+      "Restrained": "Inmovilizado",
+      "Stunned": "Aturdido",
+      "Enraptured": "Embelesado",
+      "Horrified": "Aterrorizado",
+      "Chained": "Encadenado",
+      "Corroded": "Corroído",
+      "Invisible": "Invisible",
+      "Silenced": "Silenciado",
+      "Frenzied": "Frenesí",
+      "Spectral": "Espectral"
+    },
+    "notes": [
+      "Los dominios usan las propuestas del glosario. El dominio de Miedo se nombra siempre «dominio de Miedo». El recurso Fear sigue siendo «un Miedo», «con Miedo» o «reserva de Miedo».",
+      "Trait se traduce como «rasgo» para no coincidir con Ability, que es «Habilidad». El apartado 3.1 del glosario proponía «habilidad» para Trait.",
+      "Las condiciones con nombre van como «en estado X», con la etiqueta en mayúscula y sin flexionar. Oculto y Escondido no se unifican. «Magically hidden», cuando no es la condición Hidden, se traduce como «oculto por magia».",
+      "La notación de dados se copia tal cual, incluidos 12d+4 y 12d20+2.",
+      "Los títulos usan mayúscula inicial. Si una carta se nombra a sí misma, el texto usa el mismo nombre en español.",
+      "Se conservan los nombres propios Tyfar, Illiat, Ava, Tova, Sitil, Parallecta, Vagras, Korvax, Norai, Exota, Grynn, Homet, Vyola, Ronin, Yarrow y Tekaira."
+    ]
+  },
+  "review": [
+    {
+      "nameEn": "Telekinesis",
+      "issue": "El texto original dice «12d+4». Se conserva la notación; no se interpreta como d12+4."
+    },
+    {
+      "nameEn": "Blighting Strike",
+      "issue": "El original dice «deal target takes d6+1». Se traduce el sentido recuperable: el objetivo recibe ese daño. No se cambia la notación."
+    },
+    {
+      "nameEn": "Midnight-Touched",
+      "issue": "La frase original está mal formada («When you have midnight domain cards in your loadout are from the midnight domain»). No se asume el «4 or more» de las demás cartas Touched."
+    },
+    {
+      "nameEn": "Rune Circle",
+      "issue": "El original dice «All adversaries within Melee range, who enter Melee range», sin conjunción. Se lee como adversarios que ya están a esa distancia o que entran en ella."
+    },
+    {
+      "nameEn": "Know Thy Enemy",
+      "issue": "El original pide retirar «a Stress» de la reserva de Miedo del DM. Se traduce de forma literal, sin cambiar Estrés por Miedo."
+    },
+    {
+      "nameEn": "Forager",
+      "issue": "Las seis entradas del d6 están numeradas como «1.» en el original. Se conserva esa numeración."
+    }
+  ],
+  "cards": [
+    {
+      "name": "Caminar por los muros",
+      "nameEn": "Wall Walk",
+      "level": 1,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Gasta una Esperanza para permitir que una criatura a la que puedas tocar trepe por muros y techos con la misma facilidad con la que camina por el suelo. Esto dura hasta el final de la escena o hasta que lanzas Caminar por los muros de nuevo."
+    },
+    {
+      "name": "Runa protectora",
+      "nameEn": "Rune Ward",
+      "level": 1,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Tienes un abalorio profundamente personal que puede imbuirse de magia protectora y que tú o un aliado podéis llevar como resguardo. Describe qué es y por qué es importante para ti. Quien lleva el resguardo puede gastar una Esperanza para reducir el daño entrante en 1d8.\n\nSi el resultado del dado de la runa es 8, el poder del resguardo termina después de reducir el daño en este turno. Puede recargarse gratis en tu próximo descanso."
+    },
+    {
+      "name": "Desatar el caos",
+      "nameEn": "Unleash Chaos",
+      "level": 1,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Al principio de una sesión, coloca en esta carta un número de fichas igual a tu rasgo de hechizos.\n\nHaz una tirada de hechizos contra un objetivo a distancia de lejos y gasta cualquier número de fichas para canalizar energía en bruto desde tu interior y desatarla contra él. Si tienes éxito, tira un número de d10 igual a las fichas que gastaste e inflige esa cantidad de daño mágico al objetivo. Marca un Estrés para reponer esta carta con fichas (hasta tu rasgo de hechizos).\n\nAl final de cada sesión, limpia todas las fichas no gastadas."
+    },
+    {
+      "name": "Ojo flotante",
+      "nameEn": "Floating Eye",
+      "level": 2,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Gasta una Esperanza para crear un único orbe pequeño y flotante que puedes mover a cualquier lugar a distancia de muy lejos. Mientras este hechizo está activo, puedes ver a través del orbe como si miraras desde su posición. Puedes alternar libremente entre usar tus propios sentidos y ver a través del orbe. Si el orbe recibe daño o sale del alcance, el hechizo termina."
+    },
+    {
+      "name": "Presa de ceniza",
+      "nameEn": "Cinder Grasp",
+      "level": 2,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de cuerpo a cuerpo. Si tienes éxito, el objetivo estalla en llamas al instante, recibe 1d20+3 de daño mágico y queda temporalmente en estado Ardiendo.\n\nCuando una criatura actúa mientras está en estado Ardiendo, debe recibir 2d6 de daño mágico adicional si sigue en estado Ardiendo al final de su acción."
+    },
+    {
+      "name": "Contrahechizo",
+      "nameEn": "Counterspell",
+      "level": 3,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Puedes interrumpir un efecto mágico que esté ocurriendo haciendo una tirada de reacción con tu rasgo de hechizos. Si tienes éxito, el efecto se detiene, se evitan las consecuencias y esta carta se coloca en tu reserva."
+    },
+    {
+      "name": "Vuelo",
+      "nameEn": "Flight",
+      "level": 3,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos (15). Si tienes éxito, coloca en esta carta un número de fichas igual a tu Agilidad (mínimo 1). Cuando hagas una tirada de acción mientras vuelas, gasta una ficha de esta carta. Cuando se resuelva la acción que gasta la última ficha, desciendes al suelo que hay directamente debajo de ti."
+    },
+    {
+      "name": "Desvanecerse",
+      "nameEn": "Blink Out",
+      "level": 4,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos (12). Si tienes éxito, gasta una Esperanza para teletransportarte a otro punto que puedas ver a distancia de lejos. Si hay criaturas voluntarias a distancia de muy cerca, gasta una Esperanza adicional por cada criatura para llevártelas contigo."
+    },
+    {
+      "name": "Explosión de preservación",
+      "nameEn": "Preservation Blast",
+      "level": 4,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos contra todos los objetivos a distancia de cuerpo a cuerpo. Los objetivos contra los que tienes éxito son empujados hasta la distancia de lejos y reciben d8+3 de daño mágico usando tu rasgo de hechizos."
+    },
+    {
+      "name": "Relámpago en cadena",
+      "nameEn": "Chain Lightning",
+      "level": 5,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Marca 2 de Estrés para hacer una tirada de hechizos y desatar un relámpago contra todos los objetivos a distancia de cerca. Los objetivos contra los que tienes éxito deben hacer una tirada de reacción con una Dificultad igual al resultado de tu tirada de hechizos. Los objetivos que fallan reciben 2d8+4 de daño mágico. Los adversarios adicionales a los que Relámpago en cadena aún no haya tenido como objetivo, y que estén a distancia de cerca de un objetivo anterior que haya recibido daño, también deben hacer la tirada de reacción. Los objetivos que fallan reciben 2d8+4 de daño mágico. Esta cadena continúa hasta que no queden adversarios dentro del alcance."
+    },
+    {
+      "name": "Premonición",
+      "nameEn": "Premonition",
+      "level": 5,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Puedes canalizar energía arcana para tener visiones del futuro. Una vez por descanso largo, inmediatamente después de que el DM comunique las consecuencias de una tirada que hayas hecho, puedes rescindir el movimiento y las consecuencias como si nunca hubieran ocurrido y hacer otro movimiento en su lugar."
+    },
+    {
+      "name": "Caminante de la grieta",
+      "nameEn": "Rift Walker",
+      "level": 6,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (15). Si tienes éxito, colocas una marca arcana en el suelo donde estás ahora. La próxima vez que lances con éxito Caminante de la grieta, se abre una grieta en el espacio que ofrece un paso seguro de vuelta al punto exacto donde se colocó la marca. Esta grieta permanece abierta hasta que decidas cerrarla o lances otro hechizo.\n\nPuedes terminar el hechizo en cualquier momento para lanzar Caminante de la grieta de nuevo y colocar la marca en otro lugar."
+    },
+    {
+      "name": "Telequinesis",
+      "nameEn": "Telekinesis",
+      "level": 6,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito, puedes usar tu mente para moverlo a cualquier lugar a distancia de lejos de su posición original. Puedes lanzar el objetivo elevado como un ataque haciendo una tirada de hechizos adicional contra el segundo objetivo al que intentas atacar. Si tienes éxito, infliges 12d+4 de daño físico al segundo objetivo usando tu dado de competencia."
+    },
+    {
+      "name": "Tocado por Arcano",
+      "nameEn": "Arcana-Touched",
+      "level": 7,
+      "domain": "Arcano",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando 4 o más de las cartas de dominio de tu preparación son del dominio de Arcano, obtienes los siguientes beneficios:\n\n- Bonificador de +1 a tus tiradas de hechizos\n- Una vez por descanso, puedes intercambiar los resultados de tu dado de Esperanza y tu dado de Miedo."
+    },
+    {
+      "name": "Explosión de ocultación",
+      "nameEn": "Cloaking Blast",
+      "level": 7,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Cuando haces una tirada de hechizos con éxito para lanzar un hechizo distinto, puedes gastar una Esperanza para quedar en estado Oculto. Mientras estás en estado Oculto, permaneces sin ser visto si estás quieto cuando un adversario se mueve hasta donde normalmente te vería. Cuando te mueves hacia la línea de visión de un adversario, o dentro de ella, o haces un ataque, dejas de estar en estado Oculto."
+    },
+    {
+      "name": "Aura confusa",
+      "nameEn": "Confusing Aura",
+      "level": 8,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (14). Una vez por descanso largo, si tienes éxito, creas una capa de ilusión sobre tu cuerpo que dificulta saber exactamente dónde estás. Marca cualquier cantidad de Estrés para crear otras tantas capas adicionales. Cuando un adversario te ataca, tira un número de d6 igual al número de capas activas. Si alguno saca 5 o más, se destruye una capa del aura y el ataque falla. Si todos los resultados son 4 o menos, recibes el daño y este hechizo termina."
+    },
+    {
+      "name": "Reflejo arcano",
+      "nameEn": "Arcane Reflection",
+      "level": 8,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Cuando fueras a recibir daño mágico, puedes gastar cualquier cantidad de Esperanza para tirar otros tantos d6. Si alguno saca un 6, el ataque se refleja hacia quien lo lanzó y le inflige el daño a él en su lugar."
+    },
+    {
+      "name": "Proyección sensorial",
+      "nameEn": "Sensory Projection",
+      "level": 9,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Una vez por descanso, haz una tirada de hechizos (15). Si tienes éxito, caes en una visión que te permite ver y oír con claridad cualquier lugar en el que hayas estado, como si estuvieras allí en este momento. Puedes moverte con libertad en esta visión y no te limitan la física ni los impedimentos de un cuerpo físico. Este hechizo no puede detectarse por medios mundanos ni mágicos. Sales de esta visión al recibir daño o al lanzar otro hechizo."
+    },
+    {
+      "name": "Terremoto",
+      "nameEn": "Earthquake",
+      "level": 9,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (16). Una vez por descanso, si tienes éxito, todos los objetivos a distancia de muy lejos que no estén volando deben hacer una tirada de reacción (18). Los objetivos que fallan reciben 3d10+8 de daño físico y quedan temporalmente en estado Vulnerable. Los objetivos que tienen éxito reciben la mitad del daño.\n\nAdemás, cuando tienes éxito en la tirada de hechizos, todo el terreno a distancia de muy lejos se vuelve difícil de atravesar y las estructuras dentro de este alcance pueden sufrir daño o derrumbarse."
+    },
+    {
+      "name": "Ajustar la realidad",
+      "nameEn": "Adjust Reality",
+      "level": 10,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Después de que tú o un aliado voluntario hagáis cualquier tirada, puedes gastar 5 de Esperanza para cambiar el resultado numérico de esa tirada por un resultado de tu elección. El resultado debe ser plausible dentro del rango de los dados."
+    },
+    {
+      "name": "Cielo que cae",
+      "nameEn": "Falling Sky",
+      "level": 10,
+      "domain": "Arcano",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra todos los adversarios a distancia de lejos. Marca cualquier cantidad de Estrés para hacer que lluevan fragmentos arcanos desde lo alto. Los objetivos contra los que tienes éxito reciben 12d20+2 de daño mágico por cada Estrés marcado."
+    },
+    {
+      "name": "Torbellino",
+      "nameEn": "Whirlwind",
+      "level": 1,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Cuando haces un ataque con éxito contra un objetivo a distancia de muy cerca, puedes gastar una Esperanza para usar el ataque contra todos los demás objetivos a distancia de muy cerca. Todos los adversarios adicionales contra los que tienes éxito con esta habilidad reciben la mitad del daño."
+    },
+    {
+      "name": "Volver a levantarse",
+      "nameEn": "Get Back Up",
+      "level": 1,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando recibes daño grave, puedes marcar un Estrés para reducir la gravedad en un umbral."
+    },
+    {
+      "name": "No es suficiente",
+      "nameEn": "Not Good Enough",
+      "level": 1,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando tiras tus dados de daño, puedes volver a tirar cualquier 1 o 2."
+    },
+    {
+      "name": "Temerario",
+      "nameEn": "Reckless",
+      "level": 2,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Marca un Estrés para obtener ventaja en un ataque."
+    },
+    {
+      "name": "El vínculo de un soldado",
+      "nameEn": "A Soldier’s Bond",
+      "level": 2,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Una vez por descanso largo, cuando halagas a alguien o le preguntas por algo en lo que es bueno, los dos podéis obtener 3 de Esperanza."
+    },
+    {
+      "name": "Escabullirse",
+      "nameEn": "Scramble",
+      "level": 3,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Una vez por descanso, cuando una criatura a distancia de cuerpo a cuerpo fuera a infligirte daño, puedes evitar el ataque y moverte con seguridad fuera de la distancia de cuerpo a cuerpo del enemigo."
+    },
+    {
+      "name": "Luchador versátil",
+      "nameEn": "Versatile Fighter",
+      "level": 3,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Puedes usar un rasgo del personaje distinto para un arma equipada, en lugar del rasgo que exige el arma.\n\nCuando infliges daño, puedes marcar un Estrés para usar el resultado máximo de uno de tus dados de daño en lugar de tirarlo."
+    },
+    {
+      "name": "Concentración letal",
+      "nameEn": "Deadly Focus",
+      "level": 4,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Una vez por descanso, puedes aplicar toda tu concentración a un objetivo de tu elección. Hasta que ataques a otra criatura, derrotes al objetivo o termine la batalla, obtienes un bonificador de +1 a tu Competencia."
+    },
+    {
+      "name": "Armadura fortificada",
+      "nameEn": "Fortified Armor",
+      "level": 4,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Mientras llevas armadura, obtienes un bonificador de +2 a tus umbrales de daño."
+    },
+    {
+      "name": "Ventaja del campeón",
+      "nameEn": "Champion’s Edge",
+      "level": 5,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando obtienes un éxito crítico en un ataque, puedes gastar hasta 3 de Esperanza y elegir una de las siguientes opciones por cada Esperanza gastada:\n\n- Limpias una herida.\n- Limpias un punto de armadura.\n- El objetivo debe marcar una herida adicional.\n\nNo puedes elegir la misma opción más de una vez."
+    },
+    {
+      "name": "Vitalidad",
+      "nameEn": "Vitality",
+      "level": 5,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Cuando eliges esta carta, obtienes de forma permanente dos de los siguientes beneficios:\n\n- Una casilla de Estrés\n- Una casilla de herida\n- Bonificador de +2 a tus umbrales de daño\n\nDespués coloca esta carta en tu reserva de forma permanente."
+    },
+    {
+      "name": "Curtido en batalla",
+      "nameEn": "Battle-Hardened",
+      "level": 6,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Una vez por descanso largo, cuando fueras a hacer un movimiento de muerte, puedes gastar una Esperanza para limpiar una herida en su lugar."
+    },
+    {
+      "name": "Subida de furia",
+      "nameEn": "Rage Up",
+      "level": 6,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Antes de hacer un ataque, puedes marcar un Estrés para obtener un bonificador a tu tirada de daño igual al doble de tu Fuerza. Puedes usar Subida de furia dos veces por ataque."
+    },
+    {
+      "name": "Tocado por Filos",
+      "nameEn": "Blade-Touched",
+      "level": 7,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando 4 o más de las cartas de dominio de tu preparación son del dominio de Filos, obtienes los siguientes beneficios:\n\n- Bonificador de +2 a tus tiradas de ataque\n- Bonificador de +4 a tu umbral de daño grave"
+    },
+    {
+      "name": "Golpe de refilón",
+      "nameEn": "Glancing Blow",
+      "level": 7,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando fallas un ataque, puedes marcar un Estrés para infligir el daño del arma usando la mitad de tu Competencia."
+    },
+    {
+      "name": "Frenesí",
+      "nameEn": "Frenzy",
+      "level": 8,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 3,
+      "text": "Una vez por descanso largo, puedes entrar en Frenesí hasta que no queden adversarios a la vista.\n\nMientras estás en Frenesí, no puedes usar puntos de armadura, y obtienes un bonificador de +10 a tus tiradas de daño y un bonificador de +8 a tu umbral de daño grave."
+    },
+    {
+      "name": "Grito de batalla",
+      "nameEn": "Battle Cry",
+      "level": 8,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Una vez por descanso largo, mientras cargas hacia el peligro, puedes lanzar un grito que inspira a tus aliados. Todos los aliados que puedan oírte limpian un Estrés y obtienen una Esperanza, cada uno. Además, tus aliados obtienen ventaja en las tiradas de ataque hasta que tú o un aliado saque un fallo con Miedo."
+    },
+    {
+      "name": "Sangre y gloria",
+      "nameEn": "Gore and Glory",
+      "level": 9,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando obtienes un éxito crítico en un ataque con un arma, obtienes una Esperanza adicional o limpias un Estrés adicional.\n\nAdemás, cuando infliges daño suficiente para derrotar a un enemigo, obtienes una Esperanza o limpias un Estrés."
+    },
+    {
+      "name": "Golpe del segador",
+      "nameEn": "Reaper’s Strike",
+      "level": 9,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 3,
+      "text": "Una vez por descanso largo, gasta una Esperanza para hacer una tirada de ataque. El DM te dice contra qué objetivos dentro del alcance tendría éxito. Elige uno de esos objetivos y oblígale a marcar 5 heridas."
+    },
+    {
+      "name": "Embestida",
+      "nameEn": "Onslaught",
+      "level": 10,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 3,
+      "text": "Cuando haces un ataque con éxito con tu arma, nunca infliges un daño por debajo del umbral de daño mayor del objetivo (el objetivo siempre marca un mínimo de 2 heridas).\n\nAdemás, cuando una criatura dentro del alcance de tu arma inflige daño a un aliado con un ataque que no te incluye a ti, puedes marcar un Estrés para obligarla a hacer una tirada de reacción (15). Si falla, esa criatura debe marcar una herida."
+    },
+    {
+      "name": "Monstruo de batalla",
+      "nameEn": "Battle Monster",
+      "level": 10,
+      "domain": "Filos",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Cuando haces un ataque con éxito contra un adversario, puedes marcar 4 de Estrés para obligar al objetivo a marcar un número de heridas igual al número de heridas que tienes marcadas ahora, en lugar de tirar el daño."
+    },
+    {
+      "name": "Maniobras hábiles",
+      "nameEn": "Deft Maneuvers",
+      "level": 1,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Una vez por descanso, marca un Estrés para esprintar a cualquier lugar a distancia de lejos sin hacer una tirada de Agilidad para llegar.\n\nSi terminas este movimiento a distancia de cuerpo a cuerpo de un adversario e inmediatamente haces un ataque contra él, obtienes un bonificador de +1 a la tirada de ataque."
+    },
+    {
+      "name": "Intocable",
+      "nameEn": "Untouchable",
+      "level": 1,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Obtienes un bonificador a tu Evasión igual a la mitad de tu Agilidad."
+    },
+    {
+      "name": "Lo veo venir",
+      "nameEn": "I See It Coming",
+      "level": 1,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando eres objetivo de un ataque hecho desde más allá de la distancia de cuerpo a cuerpo, puedes marcar un Estrés para tirar un d4 y obtener un bonificador a tu Evasión igual al resultado contra ese ataque."
+    },
+    {
+      "name": "Aproximación estratégica",
+      "nameEn": "Strategic Approach",
+      "level": 2,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Después de un descanso largo, coloca en esta carta un número de fichas igual a tu Conocimiento (mínimo 1). La primera vez que te mueves a distancia de cerca de un adversario y haces un ataque contra él, puedes gastar una ficha para elegir una de las siguientes opciones:\n\n- Haces el ataque con ventaja.\n- Limpias un Estrés de un aliado a distancia de cuerpo a cuerpo del adversario.\n- Añades un d8 a tu tirada de daño.\n\nCuando haces un descanso largo, limpia todas las fichas no gastadas."
+    },
+    {
+      "name": "Ferocidad",
+      "nameEn": "Ferocity",
+      "level": 2,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando haces que un adversario marque 1 o más heridas, puedes gastar 2 de Esperanza para aumentar tu Evasión en el número de heridas que haya marcado. Este bonificador dura hasta después del siguiente ataque que se haga contra ti."
+    },
+    {
+      "name": "Afianzarse",
+      "nameEn": "Brace",
+      "level": 3,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando marcas un punto de armadura para reducir el daño entrante, puedes marcar un Estrés para marcar un punto de armadura adicional."
+    },
+    {
+      "name": "Estratega",
+      "nameEn": "Tactician",
+      "level": 3,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando usas Ayudar a un aliado, ese aliado puede gastar una Esperanza para añadir una de tus Experiencias a su tirada, junto a tu dado de ventaja.\n\nCuando haces una tirada de equipo, puedes tirar un d20 como tu dado de Esperanza."
+    },
+    {
+      "name": "Impulso",
+      "nameEn": "Boost",
+      "level": 4,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Marca un Estrés para impulsarte desde un aliado voluntario a distancia de cerca, lanzarte por el aire y hacer un ataque aéreo contra un objetivo a distancia de lejos. Tienes ventaja en el ataque, añades un d10 a la tirada de daño y terminas tu movimiento a distancia de cuerpo a cuerpo del objetivo."
+    },
+    {
+      "name": "Redirigir",
+      "nameEn": "Redirect",
+      "level": 4,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando falla un ataque hecho contra ti desde más allá de la distancia de cuerpo a cuerpo, tira un número de d6 igual a tu Competencia. Si alguno saca un 6, puedes marcar un Estrés para redirigir el ataque y dañar en su lugar a un adversario a distancia de muy cerca."
+    },
+    {
+      "name": "Conoce a tu enemigo",
+      "nameEn": "Know Thy Enemy",
+      "level": 5,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando observas a una criatura, puedes hacer una tirada de Instinto contra ella. Si tienes éxito, gasta una Esperanza y pide al DM uno de estos conjuntos de información sobre el objetivo:\n\n- Sus heridas sin marcar y su Estrés.\n- Su Dificultad y sus umbrales de daño.\n- Sus ataques y los dados de daño de su ataque estándar.\n- Sus capacidades y sus Experiencias.\n\nAdemás, si tienes éxito, puedes marcar un Estrés para retirar un Estrés de la reserva de Miedo del DM."
+    },
+    {
+      "name": "Movimiento característico",
+      "nameEn": "Signature Move",
+      "level": 5,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Ponle nombre y describe tu movimiento de combate característico. Una vez por descanso, cuando realizas este movimiento característico como parte de una acción que estás llevando a cabo, puedes tirar un d20 como tu dado de Esperanza. Si tienes éxito, limpia un Estrés."
+    },
+    {
+      "name": "Respuesta rápida",
+      "nameEn": "Rapid Riposte",
+      "level": 6,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Cuando falla un ataque hecho contra ti desde la distancia de cuerpo a cuerpo, puedes marcar un Estrés y aprovechar la ocasión para infligir al atacante el daño de arma de una de tus armas activas."
+    },
+    {
+      "name": "Recuperación",
+      "nameEn": "Recovery",
+      "level": 6,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Durante un descanso corto, puedes elegir en su lugar una acción de descanso propia de un descanso largo. Puedes gastar una Esperanza para que un aliado haga lo mismo."
+    },
+    {
+      "name": "Tocado por Marcial",
+      "nameEn": "Bone-Touched",
+      "level": 7,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando 4 o más de las cartas de dominio de tu preparación son del dominio de Marcial, obtienes los siguientes beneficios:\n\n- Bonificador de +1 a Agilidad\n- Una vez por descanso, puedes gastar 3 de Esperanza para hacer que un ataque que tuvo éxito contra ti falle en su lugar."
+    },
+    {
+      "name": "Precisión cruel",
+      "nameEn": "Cruel Precision",
+      "level": 7,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando haces un ataque con éxito con un arma, obtienes un bonificador a tu tirada de daño igual a tu Destreza o a tu Agilidad, a tu elección."
+    },
+    {
+      "name": "Arrastrar",
+      "nameEn": "Wrangle",
+      "level": 8,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Haz una tirada de Agilidad contra todos los objetivos a distancia de cerca. Gasta una Esperanza para mover a los objetivos contra los que tienes éxito, y a cualquier aliado voluntario a distancia de cerca, hasta otro punto a distancia de cerca."
+    },
+    {
+      "name": "Golpe demoledor",
+      "nameEn": "Breaking Blow",
+      "level": 8,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 3,
+      "text": "Cuando haces un ataque con éxito, puedes marcar un Estrés para que el siguiente ataque con éxito contra ese mismo objetivo inflija 2d12 de daño adicional."
+    },
+    {
+      "name": "Golpe astillante",
+      "nameEn": "Splintering Strike",
+      "level": 9,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 3,
+      "text": "Gasta una Esperanza y haz un ataque contra todos los adversarios dentro del alcance de tu arma. Una vez por descanso largo, si tienes éxito contra cualquier objetivo, tira el daño de tu arma y reparte ese daño como quieras entre los objetivos contra los que tuviste éxito. Antes de infligir daño a cada objetivo, tira un dado de daño adicional y añade su resultado al daño que le infliges."
+    },
+    {
+      "name": "Al límite",
+      "nameEn": "On the Brink",
+      "level": 9,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando tienes 2 heridas o menos sin marcar, no recibes daño menor."
+    },
+    {
+      "name": "Paso veloz",
+      "nameEn": "Swift Step",
+      "level": 10,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando falla un ataque hecho contra ti, limpia un Estrés. Si no puedes limpiar un Estrés, obtienes una Esperanza."
+    },
+    {
+      "name": "Carrera mortal",
+      "nameEn": "Deathrun",
+      "level": 10,
+      "domain": "Marcial",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Gasta 3 de Esperanza para recorrer en línea recta el campo de batalla hasta un punto a distancia de lejos, y haz un ataque contra todos los adversarios que estén dentro del alcance de tu arma a lo largo de ese recorrido. Elige el orden en el que infliges daño a los objetivos contra los que tuviste éxito. Para el primero, tira el daño de tu arma con un bonificador de +1 a tu Competencia. Después retira un dado de tu tirada de daño e inflige el daño restante al siguiente objetivo. Sigue retirando un dado por cada objetivo siguiente hasta que te quedes sin dados de daño o sin adversarios.\n\nNo puedes elegir al mismo adversario como objetivo más de una vez por ataque."
+    },
+    {
+      "name": "Libro de Tyfar",
+      "nameEn": "Book of Tyfar",
+      "level": 1,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Llama salvaje: Haz una tirada de hechizos contra hasta tres adversarios a distancia de cuerpo a cuerpo. Los objetivos contra los que tienes éxito reciben 2d6 de daño mágico y deben marcar un Estrés cuando las llamas brotan de tu mano.\n\nMano mágica: Conjuras una mano mágica del mismo tamaño y la misma fuerza que la tuya a distancia de lejos.\n\nNiebla misteriosa: Haz una tirada de hechizos (13) para lanzar una niebla espesa y temporal que se reúne en una zona inmóvil a distancia de muy cerca. La niebla oscurece en gran medida esta zona y todo lo que hay en ella.",
+      "spells": [
+        {
+          "name": "Llama salvaje",
+          "nameEn": "Wild Flame",
+          "text": "Haz una tirada de hechizos contra hasta tres adversarios a distancia de cuerpo a cuerpo. Los objetivos contra los que tienes éxito reciben 2d6 de daño mágico y deben marcar un Estrés cuando las llamas brotan de tu mano."
+        },
+        {
+          "name": "Mano mágica",
+          "nameEn": "Magic Hand",
+          "text": "Conjuras una mano mágica del mismo tamaño y la misma fuerza que la tuya a distancia de lejos."
+        },
+        {
+          "name": "Niebla misteriosa",
+          "nameEn": "Mysterious Mist",
+          "text": "Haz una tirada de hechizos (13) para lanzar una niebla espesa y temporal que se reúne en una zona inmóvil a distancia de muy cerca. La niebla oscurece en gran medida esta zona y todo lo que hay en ella."
+        }
+      ]
+    },
+    {
+      "name": "Libro de Illiat",
+      "nameEn": "Book of Illiat",
+      "level": 1,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Letargo: Haz una tirada de hechizos contra un objetivo a distancia de muy cerca. Si tienes éxito, queda en estado Dormido hasta que recibe daño o hasta que el DM gasta un Miedo en su turno para limpiar esta condición.\n\nAndanada arcana: Una vez por descanso, gasta cualquier cantidad de Esperanza y dispara proyectiles mágicos que golpean a un objetivo de tu elección a distancia de cerca. Tira un número de d6 igual a la Esperanza gastada e inflige esa cantidad de daño mágico al objetivo.\n\nTelepatía: Gasta una Esperanza para abrir una línea de comunicación mental con un objetivo que puedas ver. Esta conexión dura hasta tu próximo descanso o hasta que lanzas Telepatía de nuevo.",
+      "spells": [
+        {
+          "name": "Letargo",
+          "nameEn": "Slumber",
+          "text": "Haz una tirada de hechizos contra un objetivo a distancia de muy cerca. Si tienes éxito, queda en estado Dormido hasta que recibe daño o hasta que el DM gasta un Miedo en su turno para limpiar esta condición."
+        },
+        {
+          "name": "Andanada arcana",
+          "nameEn": "Arcane Barrage",
+          "text": "Una vez por descanso, gasta cualquier cantidad de Esperanza y dispara proyectiles mágicos que golpean a un objetivo de tu elección a distancia de cerca. Tira un número de d6 igual a la Esperanza gastada e inflige esa cantidad de daño mágico al objetivo."
+        },
+        {
+          "name": "Telepatía",
+          "nameEn": "Telepathy",
+          "text": "Gasta una Esperanza para abrir una línea de comunicación mental con un objetivo que puedas ver. Esta conexión dura hasta tu próximo descanso o hasta que lanzas Telepatía de nuevo."
+        }
+      ]
+    },
+    {
+      "name": "Libro de Ava",
+      "nameEn": "Book of Ava",
+      "level": 1,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Empujón de poder: Haz una tirada de hechizos contra un objetivo a distancia de cuerpo a cuerpo.\nSi tienes éxito, es empujado hasta la distancia de lejos y recibe d10+2 de daño mágico usando tu Competencia.\n\nArmadura de Tova: Gasta una Esperanza para dar a un objetivo al que puedas tocar un bonificador de +1 a su valor de armadura hasta su próximo descanso o hasta que lanzas Armadura de Tova de nuevo.\n\nPúa de hielo: Haz una tirada de hechizos (12) para invocar una gran púa de hielo a distancia de lejos. Si la usas como arma, haz la tirada de hechizos contra la Dificultad del objetivo en su lugar. Si tienes éxito, infliges d6 de daño físico usando tu Competencia.",
+      "spells": [
+        {
+          "name": "Empujón de poder",
+          "nameEn": "Power Push",
+          "text": "Haz una tirada de hechizos contra un objetivo a distancia de cuerpo a cuerpo.\nSi tienes éxito, es empujado hasta la distancia de lejos y recibe d10+2 de daño mágico usando tu Competencia."
+        },
+        {
+          "name": "Armadura de Tova",
+          "nameEn": "Tova’s Armor",
+          "text": "Gasta una Esperanza para dar a un objetivo al que puedas tocar un bonificador de +1 a su valor de armadura hasta su próximo descanso o hasta que lanzas Armadura de Tova de nuevo."
+        },
+        {
+          "name": "Púa de hielo",
+          "nameEn": "Ice Spike",
+          "text": "Haz una tirada de hechizos (12) para invocar una gran púa de hielo a distancia de lejos. Si la usas como arma, haz la tirada de hechizos contra la Dificultad del objetivo en su lugar. Si tienes éxito, infliges d6 de daño físico usando tu Competencia."
+        }
+      ]
+    },
+    {
+      "name": "Libro de Sitil",
+      "nameEn": "Book of Sitil",
+      "level": 2,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Ajustar la apariencia: Alteras por magia tu apariencia y tu ropa para evitar que te reconozcan.\n\nParallecta: Gasta 2 de Esperanza para lanzar este hechizo sobre ti o sobre un aliado a distancia de cerca. La próxima vez que el objetivo haga un ataque, puede incluir un objetivo adicional dentro del alcance contra el que su tirada de ataque tendría éxito. Solo puedes mantener este hechizo sobre una criatura a la vez.\n\nIlusión: Haz una tirada de hechizos (14).\nSi tienes éxito, creas una ilusión visual temporal, no más grande que tú, a distancia de cerca, que dura mientras la miras. Resiste el escrutinio hasta que un observador está a distancia de cuerpo a cuerpo.",
+      "spells": [
+        {
+          "name": "Ajustar la apariencia",
+          "nameEn": "Adjust Appearance",
+          "text": "Alteras por magia tu apariencia y tu ropa para evitar que te reconozcan."
+        },
+        {
+          "name": "Parallecta",
+          "nameEn": "Parallecta",
+          "text": "Gasta 2 de Esperanza para lanzar este hechizo sobre ti o sobre un aliado a distancia de cerca. La próxima vez que el objetivo haga un ataque, puede incluir un objetivo adicional dentro del alcance contra el que su tirada de ataque tendría éxito. Solo puedes mantener este hechizo sobre una criatura a la vez."
+        },
+        {
+          "name": "Ilusión",
+          "nameEn": "Illusion",
+          "text": "Haz una tirada de hechizos (14).\nSi tienes éxito, creas una ilusión visual temporal, no más grande que tú, a distancia de cerca, que dura mientras la miras. Resiste el escrutinio hasta que un observador está a distancia de cuerpo a cuerpo."
+        }
+      ]
+    },
+    {
+      "name": "Libro de Vagras",
+      "nameEn": "Book of Vagras",
+      "level": 2,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Cerradura rúnica: Haz una tirada de hechizos (15) sobre un objeto que estés tocando y que pueda cerrarse (como una cerradura, un cofre o una caja). Una vez por descanso, si tienes éxito, puedes cerrar el objeto de modo que solo puedan abrirlo las criaturas que elijas. Alguien con acceso a la magia y una hora para estudiar el hechizo puede romperlo.\n\nPuerta arcana: Cuando no tienes adversarios a distancia de cuerpo a cuerpo, haz una tirada de hechizos (13). Si tienes éxito, gasta una Esperanza para crear un portal desde donde estás hasta un punto a distancia de lejos que puedas ver. Se cierra cuando una criatura lo ha atravesado.\n\nRevelar: Haz una tirada de hechizos. Si hay algo oculto por magia a distancia de cerca, queda revelado.",
+      "spells": [
+        {
+          "name": "Cerradura rúnica",
+          "nameEn": "Runic Lock",
+          "text": "Haz una tirada de hechizos (15) sobre un objeto que estés tocando y que pueda cerrarse (como una cerradura, un cofre o una caja). Una vez por descanso, si tienes éxito, puedes cerrar el objeto de modo que solo puedan abrirlo las criaturas que elijas. Alguien con acceso a la magia y una hora para estudiar el hechizo puede romperlo."
+        },
+        {
+          "name": "Puerta arcana",
+          "nameEn": "Arcane Door",
+          "text": "Cuando no tienes adversarios a distancia de cuerpo a cuerpo, haz una tirada de hechizos (13). Si tienes éxito, gasta una Esperanza para crear un portal desde donde estás hasta un punto a distancia de lejos que puedas ver. Se cierra cuando una criatura lo ha atravesado."
+        },
+        {
+          "name": "Revelar",
+          "nameEn": "Reveal",
+          "text": "Haz una tirada de hechizos. Si hay algo oculto por magia a distancia de cerca, queda revelado."
+        }
+      ]
+    },
+    {
+      "name": "Libro de Korvax",
+      "nameEn": "Book of Korvax",
+      "level": 3,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Levitación: Haz una tirada de hechizos para elevar temporalmente por el aire a un objetivo que puedas ver y moverlo a distancia de cerca de su posición original.\n\nRetractar: Gasta una Esperanza para obligar a un objetivo a distancia de cuerpo a cuerpo a hacer una tirada de reacción (15). Si falla, olvida el último minuto de tu conversación.\n\nCírculo rúnico: Marca un Estrés para crear un círculo mágico temporal en el suelo donde estás. Todos los adversarios que están a distancia de cuerpo a cuerpo, o que entran a distancia de cuerpo a cuerpo, reciben 2d12+4 de daño mágico y son empujados hasta la distancia de muy cerca.",
+      "spells": [
+        {
+          "name": "Levitación",
+          "nameEn": "Levitation",
+          "text": "Haz una tirada de hechizos para elevar temporalmente por el aire a un objetivo que puedas ver y moverlo a distancia de cerca de su posición original."
+        },
+        {
+          "name": "Retractar",
+          "nameEn": "Recant",
+          "text": "Gasta una Esperanza para obligar a un objetivo a distancia de cuerpo a cuerpo a hacer una tirada de reacción (15). Si falla, olvida el último minuto de tu conversación."
+        },
+        {
+          "name": "Círculo rúnico",
+          "nameEn": "Rune Circle",
+          "text": "Marca un Estrés para crear un círculo mágico temporal en el suelo donde estás. Todos los adversarios que están a distancia de cuerpo a cuerpo, o que entran a distancia de cuerpo a cuerpo, reciben 2d12+4 de daño mágico y son empujados hasta la distancia de muy cerca."
+        }
+      ]
+    },
+    {
+      "name": "Libro de Norai",
+      "nameEn": "Book of Norai",
+      "level": 3,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Atadura mística: Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito, queda temporalmente en estado Inmovilizado y debe marcar un Estrés. Si eliges como objetivo a una criatura que vuela, este hechizo la pone en tierra y la deja temporalmente en estado Inmovilizado.\n\nBola de fuego: Haz una tirada de hechizos contra un objetivo a distancia de muy lejos. Si tienes éxito, lanzas hacia él una esfera de fuego que explota al impactar. El objetivo y todas las criaturas a distancia de muy cerca de él deben hacer una tirada de reacción (13). Los objetivos que fallan reciben d20+5 de daño mágico usando tu Competencia. Los objetivos que tienen éxito reciben la mitad del daño.",
+      "spells": [
+        {
+          "name": "Atadura mística",
+          "nameEn": "Mystic Tether",
+          "text": "Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito, queda temporalmente en estado Inmovilizado y debe marcar un Estrés. Si eliges como objetivo a una criatura que vuela, este hechizo la pone en tierra y la deja temporalmente en estado Inmovilizado."
+        },
+        {
+          "name": "Bola de fuego",
+          "nameEn": "Fireball",
+          "text": "Haz una tirada de hechizos contra un objetivo a distancia de muy lejos. Si tienes éxito, lanzas hacia él una esfera de fuego que explota al impactar. El objetivo y todas las criaturas a distancia de muy cerca de él deben hacer una tirada de reacción (13). Los objetivos que fallan reciben d20+5 de daño mágico usando tu Competencia. Los objetivos que tienen éxito reciben la mitad del daño."
+        }
+      ]
+    },
+    {
+      "name": "Libro de Exota",
+      "nameEn": "Book of Exota",
+      "level": 4,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 3,
+      "text": "Repudiar: Puedes interrumpir un efecto mágico que esté ocurriendo. Haz una tirada de reacción con tu rasgo de hechizos. Una vez por descanso, si tienes éxito, el efecto se detiene y se evitan las consecuencias.\n\nCrear constructo: Gasta una Esperanza para elegir un grupo de objetos a tu alrededor y crear con ellos un constructo animado que obedece órdenes sencillas. Haz una tirada de hechizos para ordenarle que actúe. Cuando haga falta, comparte tu Evasión y tus rasgos, y sus ataques infligen 2d10+3 de daño físico. Solo puedes mantener un constructo a la vez, y se deshace cuando recibe cualquier cantidad de daño.",
+      "spells": [
+        {
+          "name": "Repudiar",
+          "nameEn": "Repudiate",
+          "text": "Puedes interrumpir un efecto mágico que esté ocurriendo. Haz una tirada de reacción con tu rasgo de hechizos. Una vez por descanso, si tienes éxito, el efecto se detiene y se evitan las consecuencias."
+        },
+        {
+          "name": "Crear constructo",
+          "nameEn": "Create Construct",
+          "text": "Gasta una Esperanza para elegir un grupo de objetos a tu alrededor y crear con ellos un constructo animado que obedece órdenes sencillas. Haz una tirada de hechizos para ordenarle que actúe. Cuando haga falta, comparte tu Evasión y tus rasgos, y sus ataques infligen 2d10+3 de daño físico. Solo puedes mantener un constructo a la vez, y se deshace cuando recibe cualquier cantidad de daño."
+        }
+      ]
+    },
+    {
+      "name": "Libro de Grynn",
+      "nameEn": "Book of Grynn",
+      "level": 4,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Desvío arcano: Una vez por descanso largo, gasta una Esperanza para anular el daño de un ataque que tenga como objetivo a ti o a un aliado a distancia de muy cerca.\n\nBloqueo temporal: Elige como objetivo un objeto a distancia de lejos. Ese objeto se detiene en el tiempo y en el espacio exactamente donde está hasta tu próximo descanso. Si una criatura intenta moverlo, haz una tirada de hechizos contra ella para mantener este hechizo.\n\nMuro de llamas: Haz una tirada de hechizos (15). Si tienes éxito, creas un muro temporal de llama mágica entre dos puntos a distancia de lejos. Todas las criaturas que estén en su trayectoria deben elegir un lado, y cualquier cosa que después atraviese el muro recibe 4d10+3 de daño mágico.",
+      "spells": [
+        {
+          "name": "Desvío arcano",
+          "nameEn": "Arcane Deflection",
+          "text": "Una vez por descanso largo, gasta una Esperanza para anular el daño de un ataque que tenga como objetivo a ti o a un aliado a distancia de muy cerca."
+        },
+        {
+          "name": "Bloqueo temporal",
+          "nameEn": "Time Lock",
+          "text": "Elige como objetivo un objeto a distancia de lejos. Ese objeto se detiene en el tiempo y en el espacio exactamente donde está hasta tu próximo descanso. Si una criatura intenta moverlo, haz una tirada de hechizos contra ella para mantener este hechizo."
+        },
+        {
+          "name": "Muro de llamas",
+          "nameEn": "Wall of Flame",
+          "text": "Haz una tirada de hechizos (15). Si tienes éxito, creas un muro temporal de llama mágica entre dos puntos a distancia de lejos. Todas las criaturas que estén en su trayectoria deben elegir un lado, y cualquier cosa que después atraviese el muro recibe 4d10+3 de daño mágico."
+        }
+      ]
+    },
+    {
+      "name": "Manifestar muro",
+      "nameEn": "Manifest Wall",
+      "level": 5,
+      "domain": "Códice",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (15). Una vez por descanso, si tienes éxito, gasta una Esperanza para crear un muro mágico temporal entre dos puntos a distancia de lejos. Puede medir hasta 50 pies de alto y formarse en cualquier ángulo. Las criaturas u objetos que estén en su trayectoria son desplazados al lado que elijan. El muro permanece hasta tu próximo descanso o hasta que lanzas Manifestar muro de nuevo."
+    },
+    {
+      "name": "Teletransporte",
+      "nameEn": "Teleport",
+      "level": 5,
+      "domain": "Códice",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Una vez por descanso largo, puedes teletransportarte al instante, junto con cualquier número de objetivos voluntarios a distancia de cerca, a un lugar en el que hayas estado. Elige una de las siguientes opciones y luego haz una tirada de hechizos (16):\n\n- Si conoces muy bien el lugar, obtienes un bonificador de +3.\n- Si has visitado el lugar con frecuencia, obtienes un bonificador de +1.\n- Si has visitado el lugar con poca frecuencia, no obtienes ningún modificador.\n- Si solo has estado allí una vez, obtienes una penalización de −2.\n\nSi tienes éxito, apareces donde pretendías ir. Si fallas, apareces fuera de rumbo, y la magnitud del fallo determina cuánto te desvías."
+    },
+    {
+      "name": "Sigilo de retribución",
+      "nameEn": "Sigil of Retribution",
+      "level": 6,
+      "domain": "Códice",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Marca a un adversario a distancia de cerca con un sigilo de retribución. El DM obtiene un Miedo. Cuando el adversario marcado inflige daño a ti o a tus aliados, coloca un d8 en esta carta. Puedes tener un número de d8 igual a tu nivel. Cuando atacas con éxito al adversario marcado, tira los dados de esta carta, añade el total a tu tirada de daño y luego limpia los dados. Este efecto termina cuando el adversario marcado es derrotado o lanzas Sigilo de retribución de nuevo."
+    },
+    {
+      "name": "Desterrar",
+      "nameEn": "Banish",
+      "level": 6,
+      "domain": "Códice",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de cerca. Si tienes éxito, tira un número de d20 igual a tu rasgo de hechizos. El objetivo debe hacer una tirada de reacción con una Dificultad igual a tu resultado más alto. Si tiene éxito, el objetivo debe marcar un Estrés, pero no queda desterrado. Una vez por descanso, si falla, queda desterrado de este plano.\n\nCuando los PJ tiran con Miedo, la Dificultad recibe una penalización de −1 y el objetivo hace otra tirada de reacción. Si tiene éxito, regresa del destierro."
+    },
+    {
+      "name": "Libro de Homet",
+      "nameEn": "Book of Homet",
+      "level": 7,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 0,
+      "text": "Atravesar: Haz una tirada de hechizos (13). Una vez por descanso, si tienes éxito, tú y todas las criaturas que te tocan podéis atravesar un muro o una puerta a distancia de cerca. El efecto termina cuando todo el mundo está al otro lado.\n\nPortal planar: Haz una tirada de hechizos (14). Una vez por descanso largo, si tienes éxito, abres un portal hacia un lugar de otra dimensión o plano de existencia en el que hayas estado. Este portal dura hasta tu próximo descanso.",
+      "spells": [
+        {
+          "name": "Atravesar",
+          "nameEn": "Pass Through",
+          "text": "Haz una tirada de hechizos (13). Una vez por descanso, si tienes éxito, tú y todas las criaturas que te tocan podéis atravesar un muro o una puerta a distancia de cerca. El efecto termina cuando todo el mundo está al otro lado."
+        },
+        {
+          "name": "Portal planar",
+          "nameEn": "Plane Gate",
+          "text": "Haz una tirada de hechizos (14). Una vez por descanso largo, si tienes éxito, abres un portal hacia un lugar de otra dimensión o plano de existencia en el que hayas estado. Este portal dura hasta tu próximo descanso."
+        }
+      ]
+    },
+    {
+      "name": "Tocado por Códice",
+      "nameEn": "Codex-Touched",
+      "level": 7,
+      "domain": "Códice",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando 4 o más de las cartas de dominio de tu preparación son del dominio de Códice, obtienes los siguientes beneficios:\n\n- Puedes marcar un Estrés para añadir tu Competencia a una tirada de hechizos.\n- Una vez por descanso, sustituye esta carta por cualquier carta de tu reserva sin pagar su coste de recuperación."
+    },
+    {
+      "name": "Libro de Vyola",
+      "nameEn": "Book of Vyola",
+      "level": 8,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Inmersión en la memoria: Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito, miras en la mente del objetivo y haces una pregunta al DM. El DM describe los recuerdos que el objetivo tenga relacionados con la respuesta.\n\nClaridad compartida: Una vez por descanso largo, gasta una Esperanza para elegir dos criaturas voluntarias. Cuando una de ellas fuera a marcar Estrés, pueden elegir cuál de las dos lo marca. Este hechizo dura hasta su próximo descanso.",
+      "spells": [
+        {
+          "name": "Inmersión en la memoria",
+          "nameEn": "Memory Delve",
+          "text": "Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito, miras en la mente del objetivo y haces una pregunta al DM. El DM describe los recuerdos que el objetivo tenga relacionados con la respuesta."
+        },
+        {
+          "name": "Claridad compartida",
+          "nameEn": "Shared Clarity",
+          "text": "Una vez por descanso largo, gasta una Esperanza para elegir dos criaturas voluntarias. Cuando una de ellas fuera a marcar Estrés, pueden elegir cuál de las dos lo marca. Este hechizo dura hasta su próximo descanso."
+        }
+      ]
+    },
+    {
+      "name": "Refugio seguro",
+      "nameEn": "Safe Haven",
+      "level": 8,
+      "domain": "Códice",
+      "type": "Hechizo",
+      "recallCost": 3,
+      "text": "Cuando tienes unos minutos de calma para concentrarte, puedes gastar 2 de Esperanza para invocar tu Refugio seguro, un gran hogar interdimensional donde tú y tus aliados podéis refugiaros. Cuando lo haces, aparece una puerta mágica en algún lugar a distancia de cerca. Solo pueden entrar las criaturas que elijas. Una vez dentro, puedes hacer que la entrada sea invisible. Tú y cualquier otra persona que esté dentro siempre podéis salir. Cuando sales, hay que invocar la puerta de nuevo.\n\nCuando haces un descanso dentro de tu propio Refugio seguro, puedes elegir una acción de descanso adicional."
+    },
+    {
+      "name": "Onda de desintegración",
+      "nameEn": "Disintegration Wave",
+      "level": 9,
+      "domain": "Códice",
+      "type": "Hechizo",
+      "recallCost": 4,
+      "text": "Haz una tirada de hechizos (18). Una vez por descanso largo, si tienes éxito, el DM te dice qué adversarios a distancia de lejos tienen una Dificultad de 18 o menos. Marca un Estrés por cada uno al que quieras golpear con este hechizo. Mueren y no pueden volver a la vida por ningún medio."
+    },
+    {
+      "name": "Libro de Ronin",
+      "nameEn": "Book of Ronin",
+      "level": 9,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 4,
+      "text": "Transformar: Haz una tirada de hechizos (15). Si tienes éxito, te transformas en un objeto inanimado no más grande que el doble de tu tamaño normal. Puedes permanecer con esta forma hasta que recibes daño.\n\nDebilitamiento eterno: Una vez por descanso largo, haz una tirada de hechizos contra un objetivo a distancia de cerca. Si tienes éxito, queda permanentemente en estado Vulnerable. No puede limpiar esta condición por ningún medio.",
+      "spells": [
+        {
+          "name": "Transformar",
+          "nameEn": "Transform",
+          "text": "Haz una tirada de hechizos (15). Si tienes éxito, te transformas en un objeto inanimado no más grande que el doble de tu tamaño normal. Puedes permanecer con esta forma hasta que recibes daño."
+        },
+        {
+          "name": "Debilitamiento eterno",
+          "nameEn": "Eternal Enervation",
+          "text": "Una vez por descanso largo, haz una tirada de hechizos contra un objetivo a distancia de cerca. Si tienes éxito, queda permanentemente en estado Vulnerable. No puede limpiar esta condición por ningún medio."
+        }
+      ]
+    },
+    {
+      "name": "Libro de Yarrow",
+      "nameEn": "Book of Yarrow",
+      "level": 10,
+      "domain": "Códice",
+      "type": "Grimorio",
+      "recallCost": 2,
+      "text": "Traba del tiempo: Haz una tirada de hechizos (18). Si tienes éxito, el tiempo se ralentiza temporalmente hasta detenerse para todos los que están a distancia de lejos, excepto para ti. Se reanuda la próxima vez que haces una tirada de acción que tiene como objetivo a otra criatura.\n\nInmunidad mágica: Gasta 5 de Esperanza para volverte inmune al daño mágico hasta tu próximo descanso.",
+      "spells": [
+        {
+          "name": "Traba del tiempo",
+          "nameEn": "Timejammer",
+          "text": "Haz una tirada de hechizos (18). Si tienes éxito, el tiempo se ralentiza temporalmente hasta detenerse para todos los que están a distancia de lejos, excepto para ti. Se reanuda la próxima vez que haces una tirada de acción que tiene como objetivo a otra criatura."
+        },
+        {
+          "name": "Inmunidad mágica",
+          "nameEn": "Magic Immunity",
+          "text": "Gasta 5 de Esperanza para volverte inmune al daño mágico hasta tu próximo descanso."
+        }
+      ]
+    },
+    {
+      "name": "Unión trascendente",
+      "nameEn": "Transcendent Union",
+      "level": 10,
+      "domain": "Códice",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Una vez por descanso largo, gasta 5 de Esperanza para lanzar este hechizo sobre dos o más criaturas voluntarias. Hasta tu próximo descanso, cuando una criatura unida por esta unión fuera a marcar Estrés o heridas, las criaturas unidas pueden elegir quién lo marca."
+    },
+    {
+      "name": "Embustero hábil",
+      "nameEn": "Deft Deceiver",
+      "level": 1,
+      "domain": "Encanto",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Gasta una Esperanza para obtener ventaja en una tirada para engañar a alguien o hacerle creer una mentira que le cuentas."
+    },
+    {
+      "name": "Embelesar",
+      "nameEn": "Enrapture",
+      "level": 1,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de cerca. Si tienes éxito, queda temporalmente en estado Embelesado. Mientras está en estado Embelesado, su atención está fija en ti, su campo de visión se estrecha y cualquier sonido que no sea tu voz queda ahogado. Una vez por descanso, si tienes éxito, puedes marcar un Estrés para obligar al objetivo en estado Embelesado a marcar un Estrés también."
+    },
+    {
+      "name": "Palabras inspiradoras",
+      "nameEn": "Inspirational Words",
+      "level": 1,
+      "domain": "Encanto",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Tu habla está imbuida de poder. Después de un descanso largo, coloca en esta carta un número de fichas igual a tu Presencia. Cuando hablas con un aliado, puedes gastar una ficha de esta carta para darle uno de los siguientes beneficios:\n\n- Tu aliado limpia un Estrés.\n- Tu aliado limpia una herida.\n- Tu aliado obtiene una Esperanza.\n\nCuando haces un descanso largo, limpia todas las fichas no gastadas."
+    },
+    {
+      "name": "Alborotador",
+      "nameEn": "Troublemaker",
+      "level": 2,
+      "domain": "Encanto",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando te burlas de un objetivo a distancia de lejos o lo provocas, haz una tirada de Presencia contra él. Una vez por descanso, si tienes éxito, tira un número de d4 igual a tu Competencia. El objetivo debe marcar Estrés igual al resultado más alto."
+    },
+    {
+      "name": "No mentirás",
+      "nameEn": "Tell No Lies",
+      "level": 2,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de muy cerca. Si tienes éxito, no puede mentirte mientras permanezca a distancia de cerca, pero no está obligado a hablar. Si le haces una pregunta y se niega a responder, debe marcar un Estrés y el efecto termina. Por lo general, el objetivo no sabe que se le ha lanzado este hechizo hasta que el hechizo le obliga a decir la verdad."
+    },
+    {
+      "name": "Destello hipnótico",
+      "nameEn": "Hypnotic Shimmer",
+      "level": 3,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra todos los adversarios que tengas delante a distancia de cerca. Una vez por descanso, si tienes éxito, creas una ilusión de colores y luces centelleantes que deja temporalmente en estado Aturdido a los objetivos contra los que tienes éxito y los obliga a marcar un Estrés. Mientras están en estado Aturdido, no pueden usar reacciones ni realizar ninguna otra acción hasta que limpian esta condición."
+    },
+    {
+      "name": "Invisibilidad",
+      "nameEn": "Invisibility",
+      "level": 3,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos (10). Si tienes éxito, marca un Estrés y elige a ti o a un aliado a distancia de cuerpo a cuerpo para que quede en estado Invisible. Una criatura en estado Invisible no puede verse salvo por medios mágicos, y las tiradas de ataque contra ella se hacen con desventaja. Coloca en esta carta un número de fichas igual a tu rasgo de hechizos. Cuando la criatura en estado Invisible realiza una acción, gasta una ficha de esta carta. Cuando se resuelve la acción que gasta la última ficha, el efecto termina.\n\nSolo puedes mantener Invisibilidad sobre una criatura a la vez."
+    },
+    {
+      "name": "Discurso tranquilizador",
+      "nameEn": "Soothing Speech",
+      "level": 4,
+      "domain": "Encanto",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Durante un descanso corto, cuando te tomas tiempo para consolar a otro personaje mientras usas con él la acción de descanso Atender heridas, limpia una herida adicional en ese personaje. Cuando lo haces, tú también limpias 2 heridas."
+    },
+    {
+      "name": "A través de tus ojos",
+      "nameEn": "Through Your Eyes",
+      "level": 4,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Elige un objetivo a distancia de muy lejos. Puedes ver a través de sus ojos y oír a través de sus oídos. Puedes alternar libremente entre usar tus propios sentidos o los del objetivo hasta que lanzas otro hechizo o hasta tu próximo descanso."
+    },
+    {
+      "name": "Palabras de discordia",
+      "nameEn": "Words of Discord",
+      "level": 5,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Susurra palabras de discordia a un adversario a distancia de cuerpo a cuerpo y haz una tirada de hechizos (13). Si tienes éxito, el objetivo debe marcar un Estrés y hacer un ataque contra otro adversario en lugar de contra ti o tus aliados.\n\nCuando este ataque termina, el objetivo se da cuenta de lo que ha ocurrido. La próxima vez que lances Palabras de discordia sobre él, obtienes una penalización de −5 a la tirada de hechizos."
+    },
+    {
+      "name": "Sondeador de pensamientos",
+      "nameEn": "Thought Delver",
+      "level": 5,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Puedes asomarte a la mente de los demás. Gasta una Esperanza para leer los pensamientos superficiales y vagos de un objetivo a distancia de lejos. Haz una tirada de hechizos contra el objetivo para buscar pensamientos más profundos y más ocultos.\n\nSi tiras con Miedo, el objetivo podría, a discreción del DM, darse cuenta de que estás leyendo sus pensamientos."
+    },
+    {
+      "name": "Nunca en segundo plano",
+      "nameEn": "Never Upstaged",
+      "level": 6,
+      "domain": "Encanto",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando marcas 1 o más heridas por un ataque, puedes marcar un Estrés para colocar en esta carta un número de fichas igual al número de heridas que marcaste. En tu siguiente ataque con éxito, obtienes un bonificador de +5 a tu tirada de daño por cada ficha que haya en esta carta y después limpias todas las fichas."
+    },
+    {
+      "name": "Compartir la carga",
+      "nameEn": "Share the Burden",
+      "level": 6,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Una vez por descanso, asume el Estrés de una criatura voluntaria a distancia de cuerpo a cuerpo. El objetivo describe qué conocimiento íntimo o qué emociones se filtran por telepatía de su mente en este momento entre vosotros. Transfiere a ti cualquier cantidad de su Estrés marcado y después obtienes una Esperanza por cada Estrés transferido."
+    },
+    {
+      "name": "Carisma infinito",
+      "nameEn": "Endless Charisma",
+      "level": 7,
+      "domain": "Encanto",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Después de hacer una tirada de acción para persuadir, mentir u obtener favor, puedes gastar una Esperanza para volver a tirar el dado de Esperanza o el dado de Miedo."
+    },
+    {
+      "name": "Tocado por Encanto",
+      "nameEn": "Grace-Touched",
+      "level": 7,
+      "domain": "Encanto",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando 4 o más de las cartas de dominio de tu preparación son del dominio de Encanto, obtienes los siguientes beneficios:\n\n- Puedes marcar un punto de armadura en lugar de marcar un Estrés.\n- Cuando fueras a obligar a un objetivo a marcar un número de heridas, puedes elegir en su lugar obligarlo a marcar esa cantidad de Estrés."
+    },
+    {
+      "name": "Proyección astral",
+      "nameEn": "Astral Projection",
+      "level": 8,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Una vez por descanso largo, marca un Estrés para crear una copia proyectada de ti que puede aparecer en cualquier lugar en el que hayas estado.\n\nPuedes ver y oír a través de la proyección como si fueras tú y afectar al mundo como si estuvieras allí. Una criatura que investigue la proyección puede notar que es de origen mágico. Este efecto dura hasta tu próximo descanso o hasta que tu proyección recibe cualquier daño."
+    },
+    {
+      "name": "Embelesamiento masivo",
+      "nameEn": "Mass Enrapture",
+      "level": 8,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 3,
+      "text": "Haz una tirada de hechizos contra todos los objetivos a distancia de lejos. Los objetivos contra los que tienes éxito quedan temporalmente en estado Embelesado. Mientras están en estado Embelesado, su atención está fija en ti, su campo de visión se estrecha y cualquier sonido que no sea tu voz queda ahogado. Marca un Estrés para obligar a todos los objetivos en estado Embelesado a marcar un Estrés, y este hechizo termina."
+    },
+    {
+      "name": "Imitador",
+      "nameEn": "Copycat",
+      "level": 9,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 3,
+      "text": "Una vez por descanso largo, esta carta puede imitar las capacidades de otra carta de dominio de nivel 8 o inferior que esté en la preparación de otro jugador. Gasta Esperanza igual a la mitad del nivel de la carta para obtener acceso a la capacidad. Dura hasta tu próximo descanso o hasta que esa persona coloca la carta en su reserva."
+    },
+    {
+      "name": "Maestro del oficio",
+      "nameEn": "Master of the Craft",
+      "level": 9,
+      "domain": "Encanto",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Obtienes un bonificador permanente de +2 a dos de tus Experiencias, o un bonificador permanente de +3 a una de tus Experiencias. Después coloca esta carta en tu reserva de forma permanente."
+    },
+    {
+      "name": "Famoso",
+      "nameEn": "Notorious",
+      "level": 10,
+      "domain": "Encanto",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "La gente sabe quién eres y qué has hecho, y te trata de otra forma por ello. Cuando te vales de tu notoriedad para conseguir lo que quieres, puedes marcar un Estrés antes de tirar para obtener un bonificador de +10 al resultado. Tu comida y tus bebidas son siempre gratis vayas donde vayas, y todo lo demás que compras se reduce en una bolsa de oro (hasta un mínimo de un puñado).\n\nEsta carta no cuenta para el máximo de 5 cartas de dominio de tu preparación y no puede colocarse en tu reserva."
+    },
+    {
+      "name": "Bis",
+      "nameEn": "Encore",
+      "level": 10,
+      "domain": "Encanto",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Cuando un aliado a distancia de cerca inflige daño a un adversario, puedes hacer una tirada de hechizos contra ese mismo objetivo. Si tienes éxito, infliges al objetivo el mismo daño que infligió tu aliado. Si tu tirada de hechizos tiene éxito con Miedo, coloca esta carta en tu reserva."
+    },
+    {
+      "name": "Hurtar y forzar",
+      "nameEn": "Pick and Pull",
+      "level": 1,
+      "domain": "Sombras",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Tienes ventaja en las tiradas de acción para forzar cerraduras no mágicas, desactivar trampas no mágicas o robar objetos a un objetivo (ya sea con sigilo o por la fuerza)."
+    },
+    {
+      "name": "Disfraz asombroso",
+      "nameEn": "Uncanny Disguise",
+      "level": 1,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Cuando tienes unos minutos para prepararte, puedes marcar un Estrés para adoptar la apariencia de cualquier humanoide que puedas imaginar con claridad. Mientras vas disfrazado, tienes ventaja en las tiradas de Presencia para evitar el escrutinio.\n\nColoca en esta carta un número de fichas igual a tu rasgo de hechizos. Cuando realizas una acción mientras vas disfrazado, gasta una ficha de esta carta. Cuando se resuelve la acción que gasta la última ficha, el disfraz cae."
+    },
+    {
+      "name": "Lluvia de hojas",
+      "nameEn": "Rain of Blades",
+      "level": 1,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Gasta una Esperanza para hacer una tirada de hechizos y conjurar hojas arrojadizas que golpean a todos los objetivos a distancia de muy cerca. Los objetivos contra los que tienes éxito reciben 1d8+2 de daño mágico usando tu Competencia.\n\nSi un objetivo al que golpeas está en estado Vulnerable, recibe 1d8 de daño adicional."
+    },
+    {
+      "name": "Espíritu de Sombras",
+      "nameEn": "Midnight Spirit",
+      "level": 2,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Gasta una Esperanza para invocar un espíritu del tamaño de un humanoide que puede mover o llevar cosas por ti hasta tu próximo descanso.\n\nTambién puedes enviarlo a atacar a un adversario. Cuando lo haces, haz una tirada de hechizos contra un objetivo a distancia de muy lejos. Si tienes éxito, el espíritu se mueve a distancia de cuerpo a cuerpo de ese objetivo. Tira un número de d6 igual a tu rasgo de hechizos e inflige esa cantidad de daño mágico al objetivo. Después el espíritu se disipa. Solo puedes tener un espíritu a la vez."
+    },
+    {
+      "name": "Atar sombras",
+      "nameEn": "Shadowbind",
+      "level": 2,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Haz una tirada de hechizos contra todos los adversarios a distancia de muy cerca. Los objetivos contra los que tienes éxito quedan temporalmente en estado Inmovilizado cuando su sombra los ata en el sitio."
+    },
+    {
+      "name": "Llave de estrangulamiento",
+      "nameEn": "Chokehold",
+      "level": 3,
+      "domain": "Sombras",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando te colocas detrás de una criatura de un tamaño parecido al tuyo, puedes marcar un Estrés para atraparla en una llave de estrangulamiento y dejarla temporalmente en estado Vulnerable.\n\nCuando una criatura ataca a un objetivo que está en estado Vulnerable de este modo, inflige 2d6 de daño adicional."
+    },
+    {
+      "name": "Velo de la noche",
+      "nameEn": "Veil of Night",
+      "level": 3,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos (13). Si tienes éxito, puedes crear una cortina temporal de oscuridad entre dos puntos a distancia de lejos. Solo tú puedes ver a través de esa oscuridad. Se te considera en estado Escondido para los adversarios que están al otro lado del velo, y tienes ventaja en los ataques que haces a través de la oscuridad. El velo permanece hasta que lanzas otro hechizo."
+    },
+    {
+      "name": "Pericia en el sigilo",
+      "nameEn": "Stealth Expertise",
+      "level": 4,
+      "domain": "Sombras",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Cuando tiras con Miedo al intentar moverte sin ser advertido por una zona peligrosa, puedes marcar un Estrés para tirar con Esperanza en su lugar.\n\nSi un aliado a distancia de cerca también intenta moverse sin ser advertido y tira con Miedo, puedes marcar un Estrés para cambiar su resultado a una tirada con Esperanza."
+    },
+    {
+      "name": "Glifo del anochecer",
+      "nameEn": "Glyph of Nightfall",
+      "level": 4,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de muy cerca. Si tienes éxito, gasta una Esperanza para conjurar un glifo oscuro sobre su cuerpo que expone sus puntos débiles y reduce temporalmente la Dificultad del objetivo en un valor igual a tu Conocimiento (mínimo 1)."
+    },
+    {
+      "name": "Retirada fantasmal",
+      "nameEn": "Phantom Retreat",
+      "level": 5,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Gasta una Esperanza para activar Retirada fantasmal en el lugar donde estás. Gasta otra Esperanza en cualquier momento antes de tu próximo descanso para desaparecer de donde estás y reaparecer donde estabas cuando activaste Retirada fantasmal. Este hechizo termina después de que reapareces."
+    },
+    {
+      "name": "Silencio",
+      "nameEn": "Hush",
+      "level": 5,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de cerca. Si tienes éxito, gasta una Esperanza para conjurar magia represora alrededor del objetivo que abarca todo lo que hay a distancia de muy cerca de él y lo sigue mientras se mueve.\n\nEl objetivo y todo lo que hay en la zona quedan en estado Silenciado hasta que el DM gasta un Miedo en su turno para limpiar esta condición, lanzas Silencio de nuevo o recibes daño mayor. Mientras están en estado Silenciado, no pueden hacer ruido ni lanzar hechizos."
+    },
+    {
+      "name": "Disfraz masivo",
+      "nameEn": "Mass Disguise",
+      "level": 6,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Cuando tienes unos minutos de silencio para concentrarte, puedes marcar un Estrés para cambiar la apariencia de todas las criaturas voluntarias a distancia de cerca. Sus nuevas formas deben compartir una estructura corporal y un tamaño generales, y pueden ser alguien o algo que hayas visto antes, o algo completamente inventado. Una criatura disfrazada tiene ventaja en las tiradas de Presencia para evitar el escrutinio.\n\nActiva una cuenta atrás (8). Avanza como consecuencia que elija el DM. Cuando se dispara, el disfraz cae."
+    },
+    {
+      "name": "Susurros oscuros",
+      "nameEn": "Dark Whispers",
+      "level": 6,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Puedes hablar en la mente de cualquier persona con la que hayas tenido contacto físico. Una vez que has abierto un canal con ella, puede responderte en tu mente. Además, puedes marcar un Estrés para hacer una tirada de hechizos contra ella. Si tienes éxito, puedes hacer al DM una de las siguientes preguntas y recibir una respuesta:\n\n- ¿Dónde está?\n- ¿Qué está haciendo?\n- ¿A qué tiene miedo?\n- ¿Qué es lo que más aprecia en el mundo?"
+    },
+    {
+      "name": "Tocado por Sombras",
+      "nameEn": "Midnight-Touched",
+      "level": 7,
+      "domain": "Sombras",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando tienes cartas del dominio de Sombras en tu preparación, obtienes los siguientes beneficios:\n\n- Una vez por descanso, cuando tienes 0 de Esperanza y el DM fuera a obtener un Miedo, puedes obtener una Esperanza en su lugar.\n- Cuando haces un ataque con éxito, puedes marcar un Estrés para añadir el resultado de tu dado de Miedo a tu tirada de daño."
+    },
+    {
+      "name": "Esquiva evanescente",
+      "nameEn": "Vanishing Dodge",
+      "level": 7,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Cuando falla un ataque hecho contra ti que fuera a infligir daño físico, puedes gastar una Esperanza para envolverte en sombra, quedar en estado Escondido y teletransportarte a un punto a distancia de cerca del atacante. Permaneces en estado Escondido hasta la próxima vez que haces una tirada de acción."
+    },
+    {
+      "name": "Cazasombras",
+      "nameEn": "Shadowhunter",
+      "level": 8,
+      "domain": "Sombras",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Tu destreza aumenta al amparo de la sombra. Mientras estás envuelto en luz tenue u oscuridad, obtienes un bonificador de +1 a tu Evasión y haces las tiradas de ataque con ventaja."
+    },
+    {
+      "name": "Carga de hechizo",
+      "nameEn": "Spellcharge",
+      "level": 8,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Cuando recibes daño mágico, coloca en esta carta fichas iguales al número de heridas que marcaste. Puedes almacenar un número de fichas igual a tu rasgo de hechizos.\n\nCuando haces un ataque con éxito contra un objetivo, puedes gastar cualquier número de fichas para añadir un d6 por cada ficha gastada a tu tirada de daño."
+    },
+    {
+      "name": "Terror nocturno",
+      "nameEn": "Night Terror",
+      "level": 9,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Una vez por descanso largo, elige los objetivos que quieras a distancia de muy cerca para que te perciban como un horror de pesadilla. Los objetivos deben tener éxito en una tirada de reacción (16) o quedar temporalmente en estado Aterrorizado. Mientras están en estado Aterrorizado, están en estado Vulnerable. Roba al DM una cantidad de Miedo igual al número de objetivos que están en estado Aterrorizado (hasta la cantidad de Miedo que hay en la reserva del DM). Tira un número de d6 igual a la cantidad de Miedo robado e inflige el daño total a cada objetivo en estado Aterrorizado. Descarta el Miedo robado."
+    },
+    {
+      "name": "Peaje del crepúsculo",
+      "nameEn": "Twilight Toll",
+      "level": 9,
+      "domain": "Sombras",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Elige un objetivo a distancia de lejos. Cuando tienes éxito en una tirada de acción contra él que no lleva a hacer una tirada de daño, coloca una ficha en esta carta. Cuando infliges daño a este objetivo, gasta cualquier número de fichas para añadir un d12 por cada ficha gastada a tu tirada de daño. Solo puedes mantener Peaje del crepúsculo sobre una criatura a la vez.\n\nCuando eliges un objetivo nuevo o haces un descanso, limpia todas las fichas no gastadas."
+    },
+    {
+      "name": "Espectro de la oscuridad",
+      "nameEn": "Specter of the Dark",
+      "level": 10,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Marca un Estrés para quedar en estado Espectral hasta que haces una tirada de acción que tiene como objetivo a otra criatura. Mientras estás en estado Espectral, eres inmune al daño físico y puedes flotar y atravesar objetos sólidos. Las demás criaturas siguen pudiendo verte mientras tienes esta forma."
+    },
+    {
+      "name": "Eclipse",
+      "nameEn": "Eclipse",
+      "level": 10,
+      "domain": "Sombras",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (16). Una vez por descanso largo, si tienes éxito, sume toda la zona a distancia de lejos en una oscuridad completa a través de la cual solo tú y tus aliados podéis ver. Las tiradas de ataque tienen desventaja cuando tienen como objetivo a ti o a un aliado dentro de esta sombra.\n\nAdemás, cuando tú o un aliado tenéis éxito con Esperanza contra un adversario dentro de esta sombra, el objetivo debe marcar un Estrés.\n\nEste hechizo dura hasta que el DM gasta un Miedo en su turno para limpiar este efecto o hasta que recibes daño grave."
+    },
+    {
+      "name": "Enredo cruel",
+      "nameEn": "Vicious Entangle",
+      "level": 1,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito, raíces y enredaderas surgen del suelo, infligen 1d8+1 de daño físico y dejan al objetivo temporalmente en estado Inmovilizado.\n\nAdemás, si tienes éxito, puedes gastar una Esperanza para dejar temporalmente en estado Inmovilizado a otro adversario a distancia de muy cerca de tu objetivo."
+    },
+    {
+      "name": "Rastreador dotado",
+      "nameEn": "Gifted Tracker",
+      "level": 1,
+      "domain": "Naturaleza",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Cuando rastreas a una criatura concreta o a un grupo de criaturas a partir de las señales de su paso, puedes gastar cualquier cantidad de Esperanza y hacer al DM otras tantas preguntas de la lista siguiente.\n\n- ¿En qué dirección se fueron?\n- ¿Hace cuánto que pasaron por aquí?\n- ¿Qué estaban haciendo en este lugar?\n- ¿Cuántos había aquí?\n\nCuando te encuentras con criaturas que has rastreado de este modo, obtienes un bonificador de +1 a tu Evasión contra ellas."
+    },
+    {
+      "name": "Lengua de la naturaleza",
+      "nameEn": "Nature’s Tongue",
+      "level": 1,
+      "domain": "Naturaleza",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Puedes hablar la lengua del mundo natural. Cuando quieres hablar con las plantas y los animales que te rodean, haz una tirada de Instinto (12). Si tienes éxito, te darán la información que conocen. Si tiras con Miedo, su conocimiento puede ser limitado o tener un coste.\n\nAdemás, antes de hacer una tirada de hechizos mientras estás en un entorno natural, puedes gastar una Esperanza para obtener un bonificador de +2 a la tirada."
+    },
+    {
+      "name": "Conjurar enjambre",
+      "nameEn": "Conjure Swarm",
+      "level": 2,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Escarabajos acorazados de Tekaira: Marca un Estrés para conjurar escarabajos acorazados que te rodean. La próxima vez que recibes daño, reduce la gravedad en un umbral. Puedes gastar una Esperanza para mantener conjurados a los escarabajos después de recibir daño.\n\nMoscas de fuego: Haz una tirada de hechizos contra todos los adversarios a distancia de cerca. Gasta una Esperanza para infligir 2d8+3 de daño mágico a los objetivos contra los que tienes éxito."
+    },
+    {
+      "name": "Familiar natural",
+      "nameEn": "Natural Familiar",
+      "level": 2,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Gasta una Esperanza para invocar a tu lado a un pequeño espíritu de la naturaleza o a una criatura del bosque hasta tu próximo descanso, hasta que lanzas Familiar natural de nuevo o hasta que el familiar es objetivo de un ataque. Si gastas una Esperanza adicional, puedes invocar un familiar que vuela. Puedes comunicarte con él, hacer una tirada de hechizos para ordenarle que realice tareas sencillas y marcar un Estrés para ver a través de sus ojos.\n\nCuando infliges daño a un adversario a distancia de cuerpo a cuerpo de tu familiar, añades un d6 a tu tirada de daño."
+    },
+    {
+      "name": "Tallo imponente",
+      "nameEn": "Towering Stalk",
+      "level": 3,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Una vez por descanso, puedes conjurar un tallo grueso y retorcido a distancia de cerca que puede treparse con facilidad. Su altura puede crecer hasta la distancia de lejos.\n\nMarca un Estrés para usar este hechizo como un ataque. Haz una tirada de hechizos contra un adversario o un grupo de adversarios a distancia de cerca. El tallo que brota eleva por el aire a los objetivos contra los que tienes éxito y los deja caer, lo que inflige d8 de daño físico usando tu Competencia."
+    },
+    {
+      "name": "Proyectil corrosivo",
+      "nameEn": "Corrosive Projectile",
+      "level": 3,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito, inflige d6+4 de daño mágico usando tu Competencia. Además, marca 2 o más de Estrés para dejarlo permanentemente en estado Corroído. Mientras un objetivo está en estado Corroído, obtiene una penalización de −1 a su Dificultad por cada 2 de Estrés que gastaste. Esta condición puede acumularse."
+    },
+    {
+      "name": "Presa mortal",
+      "nameEn": "Death Grip",
+      "level": 4,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de cerca y elige una de las siguientes opciones:\n\n- Atraes al objetivo a distancia de cuerpo a cuerpo, o te atraes tú a distancia de cuerpo a cuerpo de él.\n- Oprimes al objetivo y lo obligas a marcar 2 de Estrés.\n- Todos los adversarios que hay entre tú y el objetivo deben tener éxito en una tirada de reacción (13) o ser golpeados por enredaderas, y reciben 3d6+2 de daño físico.\n\nSi tienes éxito, las enredaderas surgen de tus manos, causan el efecto elegido y dejan al objetivo temporalmente en estado Inmovilizado."
+    },
+    {
+      "name": "Campo de curación",
+      "nameEn": "Healing Field",
+      "level": 4,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Una vez por descanso largo, puedes conjurar un campo de plantas curativas a tu alrededor. Todo lo que hay a distancia de cerca de ti brota con una naturaleza vibrante, y tanto tú como cada aliado de la zona podéis limpiar una herida.\n\nGasta 2 de Esperanza para que cada uno limpie 2 heridas en su lugar."
+    },
+    {
+      "name": "Piel de espinas",
+      "nameEn": "Thorn Skin",
+      "level": 5,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Una vez por descanso, gasta una Esperanza para que te broten espinas por todo el cuerpo. Cuando lo haces, coloca en esta carta un número de fichas igual a tu rasgo de hechizos. Cuando recibes daño, puedes gastar cualquier número de fichas para tirar esa cantidad de d6. Suma los resultados y reduce el daño entrante en esa cantidad. Si estás a distancia de cuerpo a cuerpo del atacante, inflígele esa cantidad de daño.\n\nCuando haces un descanso, limpia todas las fichas no gastadas."
+    },
+    {
+      "name": "Fortaleza salvaje",
+      "nameEn": "Wild Fortress",
+      "level": 5,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos (13). Si tienes éxito, gasta 2 de Esperanza para hacer crecer una barricada natural en forma de cúpula en la que tú y un aliado podéis poneros a cubierto. Mientras está dentro de la cúpula, una criatura no puede ser objetivo de ataques ni hacer ataques. Los ataques hechos contra la cúpula tienen éxito automáticamente. La cúpula tiene los umbrales de daño siguientes y dura hasta que marca 3 heridas. Coloca fichas en esta carta para representar las heridas marcadas.\n\nUmbrales: 15/30"
+    },
+    {
+      "name": "Recolector",
+      "nameEn": "Forager",
+      "level": 6,
+      "domain": "Naturaleza",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Como acción de descanso adicional que puedes elegir, tira un d6 para ver qué recolectas. Trabaja con el DM para describirlo y añádelo a tu inventario como consumible. Tu grupo puede llevar hasta cinco consumibles recolectados a la vez.\n\n1. Una flor insólita (limpia 2 de Estrés)\n1. Una reliquia hermosa (obtén 2 de Esperanza)\n1. Una runa arcana (+2 a una tirada de hechizos)\n1. Un vial de curación (limpia 2 heridas)\n1. Un amuleto de suerte (vuelve a tirar cualquier dado)\n1. Elige una de las opciones anteriores."
+    },
+    {
+      "name": "Corceles conjurados",
+      "nameEn": "Conjured Steeds",
+      "level": 6,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Gasta cualquier cantidad de Esperanza para conjurar otros tantos corceles mágicos (como caballos, camellos o elefantes) que tú y tus aliados podéis montar hasta vuestro próximo descanso largo o hasta que los corceles reciben cualquier daño. Los corceles duplican tu velocidad en tierra mientras viajas y, cuando hay peligro, te permiten moverte a distancia de lejos sin tener que tirar. Las criaturas que montan un corcel obtienen una penalización de −2 a las tiradas de ataque y un bonificador de +2 a las tiradas de daño."
+    },
+    {
+      "name": "Tocado por Naturaleza",
+      "nameEn": "Sage-Touched",
+      "level": 7,
+      "domain": "Naturaleza",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando 4 o más de las cartas de dominio de tu preparación son del dominio de Naturaleza, obtienes los siguientes beneficios:\n\n- Mientras estás en un entorno natural, obtienes un bonificador de +2 a tus tiradas de hechizos.\n- Una vez por descanso, puedes doblar tu Agilidad o tu Instinto al hacer una tirada que use ese rasgo. Debes elegir hacerlo antes de tirar."
+    },
+    {
+      "name": "Oleada salvaje",
+      "nameEn": "Wild Surge",
+      "level": 7,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Una vez por descanso largo, marca un Estrés para canalizar el mundo natural que te rodea y potenciarte. Describe cómo cambia tu apariencia y después coloca un d6 en esta carta con el valor 1 hacia arriba.\n\nMientras el dado de Oleada salvaje está activo, añades su valor a cada tirada de acción que haces. Después de añadir su valor a una tirada, aumenta el valor del dado de Oleada salvaje en uno. Cuando el valor del dado fuera a superar 6, o cuando haces un descanso, esta forma cae y debes marcar un Estrés adicional."
+    },
+    {
+      "name": "Duendes del bosque",
+      "nameEn": "Forest Sprites",
+      "level": 8,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (13). Si tienes éxito, gasta cualquier cantidad de Esperanza para crear otros tantos duendes pequeños del bosque, que aparecen en puntos que eliges a distancia de lejos y aportan los beneficios siguientes:\n\n- Tus aliados obtienen un bonificador de +3 a las tiradas de ataque contra adversarios que estén a distancia de cuerpo a cuerpo de un duende.\n- Un aliado que marca un punto de armadura mientras está a distancia de cuerpo a cuerpo de un duende puede marcar un punto de armadura adicional.\n\nUn duende desaparece después de conceder un beneficio o de recibir cualquier daño."
+    },
+    {
+      "name": "Barrera de rejuvenecimiento",
+      "nameEn": "Rejuvenation Barrier",
+      "level": 8,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos (15). Una vez por descanso, si tienes éxito, creas a tu alrededor una barrera temporal de energía protectora a distancia de muy cerca. Tú y cada aliado que está dentro de la barrera cuando se lanza este hechizo limpiáis 1d4 heridas. Mientras la barrera está en pie, tú y todos los aliados que estáis dentro tenéis resistencia al daño físico que viene de fuera de la barrera.\n\nCuando te mueves, la barrera te sigue."
+    },
+    {
+      "name": "Santuario de lo salvaje",
+      "nameEn": "Fane of the Wilds",
+      "level": 9,
+      "domain": "Naturaleza",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Después de un descanso largo, coloca en esta carta un número de fichas igual al número de cartas del dominio de Naturaleza que hay en tu preparación y en tu reserva.\n\nCuando fueras a hacer una tirada de hechizos, puedes gastar cualquier número de fichas después de la tirada para obtener un bonificador de +1 por cada ficha gastada.\n\nCuando obtienes un éxito crítico en una tirada de hechizos de un hechizo del dominio de Naturaleza, obtienes una ficha.\n\nCuando haces un descanso largo, limpia todas las fichas no gastadas."
+    },
+    {
+      "name": "Dominio vegetal",
+      "nameEn": "Plant Dominion",
+      "level": 9,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos (18). Una vez por descanso largo, si tienes éxito, remodelas el mundo natural y cambias la vida vegetal de los alrededores en cualquier lugar a distancia de lejos de ti. Por ejemplo, puedes hacer crecer árboles al instante, abrir un camino entre enredaderas densas o crear un muro de raíces."
+    },
+    {
+      "name": "Fuerza de la naturaleza",
+      "nameEn": "Force of Nature",
+      "level": 10,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Marca un Estrés para transformarte en un espíritu de la naturaleza enorme y obtener los beneficios siguientes:\n\n- Cuando tienes éxito en un ataque o en una tirada de hechizos, obtienes un bonificador de +10 a la tirada de daño.\n- Cuando infliges daño suficiente para derrotar a una criatura a distancia de cerca, la absorbes y limpias un punto de armadura.\n- No puedes quedar en estado Inmovilizado.\n\nAntes de hacer una tirada de acción, debes gastar una Esperanza. Si no puedes, vuelves a tu forma normal."
+    },
+    {
+      "name": "Tempestad",
+      "nameEn": "Tempest",
+      "level": 10,
+      "domain": "Naturaleza",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Elige una de las tempestades siguientes y haz una tirada de hechizos contra todos los objetivos a distancia de lejos. Los objetivos contra los que tienes éxito sufren sus efectos hasta que el DM gasta un Miedo en su turno para terminar este hechizo.\n\n- Ventisca: inflige 2d20+8 de daño mágico y los objetivos quedan temporalmente en estado Vulnerable.\n- Huracán: inflige 3d10+10 de daño mágico y elige una dirección en la que sopla el viento. Los objetivos no pueden moverse contra el viento.\n- Tormenta de arena: inflige 5d6+9 de daño mágico. Los ataques hechos desde más allá de la distancia de cuerpo a cuerpo tienen desventaja."
+    },
+    {
+      "name": "Faro de rayo",
+      "nameEn": "Bolt Beacon",
+      "level": 1,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito, gasta una Esperanza para enviarle un rayo de luz trémula que inflige d8+2 de daño mágico usando tu Competencia. El objetivo queda temporalmente en estado Vulnerable y brilla con intensidad hasta que se limpia esta condición."
+    },
+    {
+      "name": "Toque reparador",
+      "nameEn": "Mending Touch",
+      "level": 1,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Pones las manos sobre una criatura y canalizas magia sanadora para cerrar sus heridas. Cuando puedes tomarte unos minutos para concentrarte en el objetivo al que ayudas, puedes gastar 2 de Esperanza para limpiarle una herida o un Estrés.\n\nUna vez por descanso largo, cuando empleas este tiempo de curación en aprender algo nuevo sobre esa criatura o en revelar algo sobre ti, puedes limpiarle 2 heridas o 2 de Estrés en su lugar."
+    },
+    {
+      "name": "Reafirmación",
+      "nameEn": "Reassurance",
+      "level": 1,
+      "domain": "Esplendor",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Una vez por descanso, después de que un aliado intente una tirada de acción pero antes de que se apliquen las consecuencias, puedes ofrecer ayuda o palabras de apoyo. Cuando lo haces, tu aliado puede volver a tirar sus dados."
+    },
+    {
+      "name": "Últimas palabras",
+      "nameEn": "Final Words",
+      "level": 2,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Puedes infundir a un cadáver un momento de vida para hablar con él. Haz una tirada de hechizos (13). Si tienes éxito con Esperanza, el cadáver responde hasta tres preguntas. Si tienes éxito con Miedo, el cadáver responde una pregunta. El cadáver responde con la verdad, pero no puede transmitir información que no conociera en vida. Si fallas, o cuando el cadáver ha terminado de responder a tus preguntas, el cuerpo se convierte en polvo."
+    },
+    {
+      "name": "Manos sanadoras",
+      "nameEn": "Healing Hands",
+      "level": 2,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos (13) y elige como objetivo a una criatura que no seas tú a distancia de cuerpo a cuerpo. Si tienes éxito, marca un Estrés para limpiar 2 heridas o 2 de Estrés en el objetivo. Si fallas, marca un Estrés para limpiar una herida o un Estrés en el objetivo. No puedes sanar al mismo objetivo otra vez hasta tu próximo descanso largo."
+    },
+    {
+      "name": "Segundo aliento",
+      "nameEn": "Second Wind",
+      "level": 3,
+      "domain": "Esplendor",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Una vez por descanso, cuando tienes éxito en un ataque contra un adversario, puedes limpiar 3 de Estrés o una herida. Si tienes éxito con Esperanza, también limpias 3 de Estrés o una herida en un aliado a distancia de cerca de ti."
+    },
+    {
+      "name": "Voz de la razón",
+      "nameEn": "Voice of Reason",
+      "level": 3,
+      "domain": "Esplendor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Hablas con un poder y una autoridad sin igual. Tienes ventaja en las tiradas de acción para rebajar la tensión de situaciones violentas o convencer a alguien de que siga tu ejemplo.\n\nAdemás, te creces en los momentos de apuro. Cuando todas tus casillas de Estrés están marcadas, obtienes un bonificador de +1 a tu Competencia para las tiradas de daño."
+    },
+    {
+      "name": "Resguardo de vida",
+      "nameEn": "Life Ward",
+      "level": 4,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Gasta 3 de Esperanza y elige un aliado a distancia de cerca. Queda marcado con un sigilo luminoso de protección. Cuando este aliado fuera a hacer un movimiento de muerte, ese aliado limpia una herida en su lugar.\n\nEste efecto termina cuando salva al objetivo de un movimiento de muerte, cuando lanzas Resguardo de vida sobre otro objetivo o cuando haces un descanso largo."
+    },
+    {
+      "name": "Adivinación",
+      "nameEn": "Divination",
+      "level": 4,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Una vez por descanso largo, gasta 3 de Esperanza para llegar a las fuerzas del más allá y hacer una pregunta de «sí o no» sobre un suceso, una persona, un lugar o una situación del futuro próximo. Por un momento, el presente se desvanece y ves la respuesta ante ti."
+    },
+    {
+      "name": "Castigo",
+      "nameEn": "Smite",
+      "level": 5,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Una vez por descanso, gasta 3 de Esperanza para cargar tu castigo poderoso. La próxima vez que atacas con éxito con un arma, dobla el resultado de tu tirada de daño. Este ataque inflige daño mágico con independencia del tipo de daño del arma."
+    },
+    {
+      "name": "Moldear material",
+      "nameEn": "Shape Material",
+      "level": 5,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Gasta una Esperanza para moldear una sección de material natural que estés tocando (como piedra, hielo o madera) según tu propósito. La zona del material no puede ser más grande que tú. Por ejemplo, puedes formar una herramienta rudimentaria o crear una puerta.\n\nSolo puedes afectar al material que está a distancia de cerca del punto que tocas."
+    },
+    {
+      "name": "Restauración",
+      "nameEn": "Restoration",
+      "level": 6,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Después de un descanso largo, coloca en esta carta un número de fichas igual a tu rasgo de hechizos. Toca a una criatura y gasta cualquier número de fichas para limpiar 2 heridas o 2 de Estrés por cada ficha gastada.\n\nTambién puedes gastar una ficha de esta carta al tocar a una criatura para limpiar la condición Vulnerable o sanar una dolencia física o mágica (el DM puede exigir fichas adicionales según la intensidad de la dolencia).\n\nCuando haces un descanso largo, limpia todas las fichas no gastadas."
+    },
+    {
+      "name": "Zona de protección",
+      "nameEn": "Zone of Protection",
+      "level": 6,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (16). Una vez por descanso largo, si tienes éxito, elige un punto a distancia de lejos y crea allí una zona de protección visible para todos los aliados que estén a distancia de muy cerca de ese punto. Cuando lo haces, coloca un d6 en esta carta con el valor 1 hacia arriba. Cuando un aliado que está en esta zona recibe daño, lo reduce en el valor del dado. Después aumentas el valor del dado en uno. Cuando el valor del dado fuera a superar 6, este efecto termina."
+    },
+    {
+      "name": "Tocado por Esplendor",
+      "nameEn": "Splendor-Touched",
+      "level": 7,
+      "domain": "Esplendor",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando 4 o más de las cartas de dominio de tu preparación son del dominio de Esplendor, obtienes los siguientes beneficios:\n\n- Bonificador de +3 a tu umbral de daño grave\n- Una vez por descanso largo, cuando el daño entrante fuera a exigirte marcar un número de heridas, puedes elegir marcar esa cantidad de Estrés o gastar esa cantidad de Esperanza en su lugar."
+    },
+    {
+      "name": "Golpe sanador",
+      "nameEn": "Healing Strike",
+      "level": 7,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Cuando infliges daño a un adversario, puedes gastar 2 de Esperanza para limpiar una herida en un aliado a distancia de cerca."
+    },
+    {
+      "name": "Aura de escudo",
+      "nameEn": "Shield Aura",
+      "level": 8,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Marca un Estrés para lanzar un aura protectora sobre un objetivo a distancia de muy cerca. Cuando el objetivo marca un punto de armadura, ese objetivo reduce la gravedad del ataque en un umbral adicional. Si este hechizo hace que una criatura que fuera a recibir daño no marque ninguna herida, el efecto termina.\n\nSolo puedes mantener Aura de escudo sobre una criatura a la vez."
+    },
+    {
+      "name": "Luz solar aturdidora",
+      "nameEn": "Stunning Sunlight",
+      "level": 8,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos para desatar rayos potentes de luz solar ardiente contra todos los adversarios que tengas delante a distancia de lejos. Si tienes éxito, gasta cualquier cantidad de Esperanza y obliga a otros tantos objetivos contra los que tuviste éxito a hacer una tirada de reacción (14).\n\nLos objetivos que tienen éxito reciben 3d20+3 de daño mágico. Los objetivos que fallan reciben 4d20+5 de daño mágico y quedan temporalmente en estado Aturdido. Mientras están en estado Aturdido, no pueden usar reacciones ni realizar ninguna otra acción hasta que limpian esta condición."
+    },
+    {
+      "name": "Haz de salvación",
+      "nameEn": "Salvation Beam",
+      "level": 9,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (16). Si tienes éxito, marca cualquier cantidad de Estrés para elegir como objetivo una línea de aliados a distancia de lejos. Puedes limpiar en los objetivos un número de heridas igual a la cantidad de Estrés marcado, repartido entre ellos como quieras."
+    },
+    {
+      "name": "Aura abrumadora",
+      "nameEn": "Overwhelming Aura",
+      "level": 9,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (15) para potenciar tu aura por magia. Si tienes éxito, gasta 2 de Esperanza para que tu Presencia sea igual a tu rasgo de hechizos hasta tu próximo descanso largo.\n\nMientras este hechizo está activo, un adversario debe marcar un Estrés cuando te elige como objetivo de un ataque."
+    },
+    {
+      "name": "Resurrección",
+      "nameEn": "Resurrection",
+      "level": 10,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (20). Si tienes éxito, devuelves a plena fuerza a una criatura que no lleva muerta más de 100 años. Después tira un d6. Con un resultado de 5 o menos, coloca esta carta en tu reserva de forma permanente.\n\nSi fallas, no puedes lanzar Resurrección de nuevo durante una semana."
+    },
+    {
+      "name": "Vigorización",
+      "nameEn": "Invigoration",
+      "level": 10,
+      "domain": "Esplendor",
+      "type": "Hechizo",
+      "recallCost": 3,
+      "text": "Cuando tú o un aliado a distancia de cerca habéis usado una capacidad que tiene un límite de agotamiento (como una vez por descanso o una vez por sesión), puedes gastar cualquier cantidad de Esperanza y tirar esa cantidad de d6. Si alguno saca un 6, la capacidad puede usarse de nuevo."
+    },
+    {
+      "name": "Yo soy tu escudo",
+      "nameEn": "I Am Your Shield",
+      "level": 1,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando un aliado a distancia de muy cerca fuera a recibir daño, puedes marcar un Estrés para interponerte y convertirte tú en el objetivo del ataque. Cuando recibes daño de este ataque, puedes marcar cualquier número de puntos de armadura."
+    },
+    {
+      "name": "Lo esencial",
+      "nameEn": "Bare Bones",
+      "level": 1,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Cuando decides no equipar armadura, tienes un valor de armadura base de 3 + tu Fuerza y usas lo siguiente como umbrales de daño base:\n\n- Grado 1: 9/19\n- Grado 2: 11/24\n- Grado 3: 13/31\n- Grado 4: 15/35"
+    },
+    {
+      "name": "Empujón contundente",
+      "nameEn": "Forceful Push",
+      "level": 1,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Haz un ataque con tu arma principal contra un objetivo a distancia de cuerpo a cuerpo. Si tienes éxito, infliges daño y lo empujas hasta la distancia de cerca. Si tienes éxito con Esperanza, añade un d6 a tu tirada de daño.\n\nAdemás, puedes gastar una Esperanza para dejarlo temporalmente en estado Vulnerable."
+    },
+    {
+      "name": "Golpe con el cuerpo",
+      "nameEn": "Body Basher",
+      "level": 2,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Usas toda la fuerza de tu cuerpo en una pelea. En un ataque con éxito que use un arma con distancia de cuerpo a cuerpo, obtienes un bonificador a tu tirada de daño igual a tu Fuerza."
+    },
+    {
+      "name": "Presencia audaz",
+      "nameEn": "Bold Presence",
+      "level": 2,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 0,
+      "text": "Cuando haces una tirada de Presencia, puedes gastar una Esperanza para añadir tu Fuerza a la tirada.\n\nAdemás, una vez por descanso, cuando fueras a obtener una condición, puedes describir cómo tu presencia audaz te ayuda en la situación y evitar obtener la condición."
+    },
+    {
+      "name": "Inspiración crítica",
+      "nameEn": "Critical Inspiration",
+      "level": 3,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Una vez por descanso, cuando obtienes un éxito crítico en un ataque, todos los aliados a distancia de muy cerca pueden limpiar un Estrés u obtener una Esperanza."
+    },
+    {
+      "name": "Apóyate en mí",
+      "nameEn": "Lean on Me",
+      "level": 3,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Una vez por descanso largo, cuando consuelas o inspiras a un aliado que falló una tirada de acción, los dos podéis limpiar 2 de Estrés."
+    },
+    {
+      "name": "Muro de apoyo",
+      "nameEn": "Support Tank",
+      "level": 4,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Cuando un aliado a distancia de cerca falla una tirada, puedes gastar 2 de Esperanza para permitirle volver a tirar su dado de Esperanza o su dado de Miedo."
+    },
+    {
+      "name": "Provócalos",
+      "nameEn": "Goad Them On",
+      "level": 4,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Describe cómo provocas a un objetivo a distancia de cerca y después haz una tirada de Presencia contra él. Si tienes éxito, el objetivo debe marcar un Estrés y, la próxima vez que el DM le dé el foco, debe elegirte como objetivo de un ataque, que hace con desventaja."
+    },
+    {
+      "name": "Golpe que enardece",
+      "nameEn": "Rousing Strike",
+      "level": 5,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Una vez por descanso, cuando obtienes un éxito crítico en un ataque, tú y cada aliado que pueda verte u oírte podéis limpiar una herida o 1d4 de Estrés."
+    },
+    {
+      "name": "Armero",
+      "nameEn": "Armorer",
+      "level": 5,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Mientras llevas armadura, obtienes un bonificador de +1 a tu valor de armadura.\n\nDurante un descanso, cuando eliges reparar tu armadura como acción de descanso, tus aliados también limpian un punto de armadura."
+    },
+    {
+      "name": "Inevitable",
+      "nameEn": "Inevitable",
+      "level": 6,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando fallas una tirada de acción, tu siguiente tirada de acción tiene ventaja."
+    },
+    {
+      "name": "Levántate",
+      "nameEn": "Rise Up",
+      "level": 6,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Obtienes un bonificador a tu umbral de daño grave igual a tu Competencia.\n\nCuando marcas 1 o más heridas por un ataque, limpia un Estrés."
+    },
+    {
+      "name": "Quitárselo de encima",
+      "nameEn": "Shrug It Off",
+      "level": 7,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando fueras a recibir daño, puedes marcar un Estrés para reducir la gravedad del daño en un umbral. Cuando lo haces, tira un d6. Con un resultado de 3 o menos, coloca esta carta en tu reserva."
+    },
+    {
+      "name": "Tocado por Valor",
+      "nameEn": "Valor-Touched",
+      "level": 7,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando 4 o más de las cartas de dominio de tu preparación son del dominio de Valor, obtienes los siguientes beneficios:\n\n- Bonificador de +1 a tu valor de armadura\n- Cuando marcas 1 o más heridas sin marcar un punto de armadura, limpia un punto de armadura."
+    },
+    {
+      "name": "Golpe al suelo",
+      "nameEn": "Ground Pound",
+      "level": 8,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Gasta 2 de Esperanza para golpear el suelo donde estás y haz una tirada de Fuerza contra todos los objetivos a distancia de muy cerca. Los objetivos contra los que tienes éxito son lanzados hasta la distancia de lejos y deben hacer una tirada de reacción (17). Los objetivos que fallan reciben 4d10+8 de daño. Los objetivos que tienen éxito reciben la mitad del daño."
+    },
+    {
+      "name": "Impulso total",
+      "nameEn": "Full Surge",
+      "level": 8,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Una vez por descanso largo, marca 3 de Estrés para llevar tu cuerpo al límite. Obtienes un bonificador de +2 a todos tus rasgos de personaje hasta tu próximo descanso."
+    },
+    {
+      "name": "Predicar con el ejemplo",
+      "nameEn": "Lead by Example",
+      "level": 9,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 3,
+      "text": "Cuando infliges daño a un adversario, puedes marcar un Estrés y describir cómo animas a tus aliados. El siguiente PJ que haga un ataque contra ese adversario puede limpiar un Estrés u obtener una Esperanza."
+    },
+    {
+      "name": "Mantener la línea",
+      "nameEn": "Hold the Line",
+      "level": 9,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Describe la postura defensiva que adoptas y gasta una Esperanza. Si un adversario se mueve a distancia de muy cerca, es atraído a distancia de cuerpo a cuerpo y queda en estado Inmovilizado.\n\nEsta condición dura hasta que te mueves, hasta que fallas una tirada con Miedo o hasta que el DM gasta 2 de Miedo en su turno para limpiarla."
+    },
+    {
+      "name": "Inquebrantable",
+      "nameEn": "Unbreakable",
+      "level": 10,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 4,
+      "text": "Cuando marcas tu última herida, en lugar de hacer un movimiento de muerte, puedes tirar un d6 y limpiar un número de heridas igual al resultado. Después coloca esta carta en tu reserva."
+    },
+    {
+      "name": "Armadura inquebrantable",
+      "nameEn": "Unyielding Armor",
+      "level": 10,
+      "domain": "Valor",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando fueras a marcar un punto de armadura, tira un número de d6 igual a tu Competencia. Si alguno saca un 6, reduce la gravedad en un umbral sin marcar un punto de armadura."
+    },
+    {
+      "name": "Velo umbrío",
+      "nameEn": "Umbral Veil",
+      "level": 1,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Una vez por descanso, puedes marcar un Estrés para envolverte en energía sombría. Cuando lo haces, coloca en esta carta un número de fichas igual a la cantidad de Miedo que hay en la reserva del DM. Después de que se haga una tirada de ataque contra ti, puedes gastar cualquier número de fichas para aplicar al resultado una penalización de −1 por cada ficha gastada. Al final de la escena, limpia todas las fichas no gastadas."
+    },
+    {
+      "name": "Voz de Miedo",
+      "nameEn": "Voice of Dread",
+      "level": 1,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Puedes hablar por magia con una criatura que puedas ver y atormentarla con tus palabras. Haz una tirada de hechizos contra ella. Si tienes éxito, debe marcar un Estrés y queda paralizada por el terror, lo que la deja temporalmente en estado Inmovilizado."
+    },
+    {
+      "name": "Golpe marchitante",
+      "nameEn": "Blighting Strike",
+      "level": 1,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito: si tiras con Esperanza, el objetivo recibe d6+1 de daño mágico usando tu Competencia. Si tiras con Miedo, el objetivo recibe d10+1 de daño mágico usando tu Competencia. El siguiente ataque con éxito del objetivo inflige la mitad del daño. Si fallas, debes gastar una Esperanza o marcar un Estrés."
+    },
+    {
+      "name": "Sifón de esencia",
+      "nameEn": "Siphon Essence",
+      "level": 2,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de muy cerca. Una vez por descanso largo, si tienes éxito, el objetivo recibe d12+4 de daño mágico usando tu Competencia. Si tienes éxito con Miedo, obtienes un bonificador de +1 a tu Competencia para este ataque. Limpias un número de heridas igual al número de heridas que el objetivo marcó por este ataque."
+    },
+    {
+      "name": "Represalia horrenda",
+      "nameEn": "Hideous Retribution",
+      "level": 2,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Cuando un aliado a distancia de cerca recibe daño de un objetivo que puedes ver, puedes hacer una tirada de reacción contra el objetivo usando tu rasgo de hechizos. Si tienes éxito, marca un Estrés para infligir d6 de daño mágico usando tu Competencia."
+    },
+    {
+      "name": "Aterrorizar",
+      "nameEn": "Terrify",
+      "level": 3,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de cerca. Si tienes éxito, el objetivo marca 1d4 de Estrés, y puedes hacer que huya una distancia más lejos de ti (por ejemplo, de muy cerca a cerca, o de cerca a lejos). Si tienes éxito con Miedo, el objetivo también queda temporalmente en estado Vulnerable."
+    },
+    {
+      "name": "Trauma compartido",
+      "nameEn": "Shared Trauma",
+      "level": 3,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Puedes transferir el sufrimiento de una criatura a otra. Una vez por descanso, marca cualquier número de heridas en una criatura voluntaria a distancia de cuerpo a cuerpo para limpiar el mismo número de heridas en otra criatura voluntaria a distancia de cuerpo a cuerpo."
+    },
+    {
+      "name": "Cadenas de aflicción",
+      "nameEn": "Chains of Affliction",
+      "level": 4,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Marca 2 de Estrés para Encadenar temporalmente a un objetivo a distancia de cerca. Cuando una criatura en estado Encadenado inflige daño, el objetivo de su ataque marca una herida menos de las que marcaría normalmente. No puedes tener más de una criatura en estado Encadenado a la vez."
+    },
+    {
+      "name": "Invocar horror",
+      "nameEn": "Summon Horror",
+      "level": 4,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Una vez por escena, marca un Estrés para invocar una criatura de otro mundo que inflige d8+1 de daño mágico, usando tu rasgo de hechizos, a un objetivo a distancia de lejos. Si el objetivo marca alguna herida por este ataque, debe tener éxito en una tirada de reacción (12) para armarse de valor contra el horror, o marcar una cantidad igual de Estrés. Después de hacer el ataque, la criatura se disipa."
+    },
+    {
+      "name": "Golpe funesto",
+      "nameEn": "Dire Strike",
+      "level": 5,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Cuando un objetivo marca cualquier número de heridas por un ataque que haces, puedes gastar una Esperanza para drenarle poder. El DM pierde un Miedo."
+    },
+    {
+      "name": "Niebla espectral",
+      "nameEn": "Spectral Mist",
+      "level": 5,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 0,
+      "text": "Gasta 2 de Esperanza para conjurar una niebla inquietante que vuelve momentáneamente incorpóreos a ti y a los aliados que elijas a distancia de cerca. Mientras una criatura es incorpórea, puede atravesar objetos sólidos y es inmune al daño físico. Vuelve a ser corpórea después de atravesar un objeto sólido o de hacer una tirada de acción. Si no ocurre nada de eso, este efecto dura hasta el final de la escena."
+    },
+    {
+      "name": "Fuego oscuro",
+      "nameEn": "Darkfire",
+      "level": 6,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Una vez por escena, gasta cualquier cantidad de Esperanza para elegir como objetivo a otros tantos adversarios a distancia de cerca. Cada objetivo hace una tirada de reacción (15). Los objetivos que fallan reciben d8+6 de daño mágico usando tu rasgo de hechizos mientras el fuego oscuro los envuelve. Los objetivos que tienen éxito reciben la mitad del daño."
+    },
+    {
+      "name": "Susto repentino",
+      "nameEn": "Jump Scare",
+      "level": 6,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Cuando infliges daño mágico a un objetivo, puedes marcar un Estrés para teletransportarte a distancia de cuerpo a cuerpo de él. Cuando lo haces, queda en estado Vulnerable hasta que marca 1 o más heridas."
+    },
+    {
+      "name": "Tocado por Miedo",
+      "nameEn": "Dread-Touched",
+      "level": 7,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Cuando 4 o más de las cartas de dominio de tu preparación son del dominio de Miedo, obtienes los siguientes beneficios: cuando tienes éxito con Miedo, puedes marcar 2 de Estrés para impedir que el DM obtenga un Miedo. Una vez por descanso, al hacer una tirada de acción, puedes obtener un bonificador a la tirada igual a la cantidad de Miedo que hay en la reserva del DM."
+    },
+    {
+      "name": "Muro de hambre",
+      "nameEn": "Wall of Hunger",
+      "level": 7,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (10). Si tienes éxito, puedes gastar una Esperanza para crear un muro visible de energía necrótica que se retuerce entre dos puntos a distancia de lejos. El muro dura hasta que marcas una herida o lanzas este hechizo de nuevo. Una criatura que esté dentro del muro cuando aparece, o que lo atraviese, debe marcar 2 de Estrés."
+    },
+    {
+      "name": "Carne sobrenatural",
+      "nameEn": "Eldritch Flesh",
+      "level": 8,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 1,
+      "text": "Obtienes un bonificador de +1 a tus umbrales de daño por cada Estrés que tengas marcado. Además, cuando tiras con Miedo, puedes gastar 2 de Esperanza para limpiar un punto de armadura."
+    },
+    {
+      "name": "Ejército oscuro",
+      "nameEn": "Dark Army",
+      "level": 8,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos (14). Una vez por descanso largo, si tienes éxito, puedes invocar demonios que te rodean y se mueven contigo. Coloca 8 fichas en esta carta. Cuando infliges daño a un objetivo a distancia de muy cerca, puedes gastar cualquier número de fichas para añadir 1d8 por cada ficha gastada a tu tirada de daño. Además, cuando recibes daño, puedes gastar cualquier número de fichas para reducir el daño en 1d8 por cada ficha gastada. Cada vez que gastas una ficha, un demonio actúa en tu nombre y después desaparece. Cuando haces un descanso, limpia todas las fichas no gastadas."
+    },
+    {
+      "name": "Condenación",
+      "nameEn": "Damnation",
+      "level": 9,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Haz una tirada de hechizos contra un objetivo a distancia de lejos. Si tienes éxito, marca cualquier cantidad de Estrés para tirar otros tantos d20 e infligir daño mágico igual al resultado total. Si este ataque derrota al objetivo, todos los adversarios a distancia de lejos del objetivo deben marcar un Estrés."
+    },
+    {
+      "name": "Saborear la angustia",
+      "nameEn": "Savor the Anguish",
+      "level": 9,
+      "domain": "Miedo",
+      "type": "Habilidad",
+      "recallCost": 1,
+      "text": "Cuando un adversario a distancia de cerca recibe daño grave, puedes limpiar un Estrés."
+    },
+    {
+      "name": "Avatar del terror",
+      "nameEn": "Avatar of Terror",
+      "level": 10,
+      "domain": "Miedo",
+      "type": "Hechizo",
+      "recallCost": 2,
+      "text": "Marca un Estrés para transformarte en una criatura alimentada por el miedo. Mientras tienes esta forma, obtienes un bonificador de 1d6 a tus tiradas de daño por cada Miedo que hay en la reserva del DM. Además, obtienes una Esperanza cuando el DM gasta un Miedo para dar el foco a un adversario a distancia de muy cerca. Antes de hacer una tirada de acción, debes gastar una Esperanza. Si no puedes, vuelves a tu forma normal."
+    },
+    {
+      "name": "Invocar tormento",
+      "nameEn": "Invoke Torment",
+      "level": 10,
+      "domain": "Miedo",
+      "type": "Habilidad",
+      "recallCost": 2,
+      "text": "Infliges el doble de daño a los objetivos que tienen todo su Estrés marcado. Además, cuando un adversario a distancia de cerca es derrotado con todo su Estrés marcado, obtienes una Esperanza."
+    }
+  ]
+}
