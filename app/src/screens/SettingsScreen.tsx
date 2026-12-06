@@ -1,5 +1,4 @@
 import { useCallback, useState } from "react";
-import { isTauri, openLibraryDir } from "../library/tauri.ts";
 import { CANVAS_H, CANVAS_W } from "../model/geometry.ts";
 import { BUNDLED_FONTS, resolveFont } from "../fonts.ts";
 import { classifyFontFiles, type FontRole } from "../fontFiles.ts";
@@ -143,39 +142,6 @@ export function SettingsScreen() {
             <div onMouseEnter={() => setLens(["secondText"])} onMouseLeave={() => setLens(null)}>
               <Slider label="Oscurecer el texto secundario" min={0} max={0.5} step={0.01} value={settings.darken} onChange={(darken) => setSettings({ ...settings, darken })} />
             </div>
-          </Section>
-          <Section id="settings-library" title="Biblioteca" hint="Dónde viven las cartas.">
-            <p className="muted">{library.usingMemory ? "Esta sesión vive en memoria" : library.rootLabel}</p>
-            <div className="row">
-              <button
-                type="button"
-                className="btn btn-secondary"
-                aria-disabled={!isTauri() || library.usingMemory}
-                title={!isTauri() ? "Solo en la app de escritorio" : library.usingMemory ? "Esta sesión vive en memoria" : library.rootLabel}
-                onClick={() => {
-                  if (isTauri() && !library.usingMemory) void openLibraryDir();
-                }}
-              >
-                Abrir carpeta
-              </button>
-              <button
-                type="button"
-                className="btn btn-secondary"
-                aria-disabled={!isTauri()}
-                title={isTauri() ? "Elegir otra carpeta" : "Solo en la app de escritorio"}
-                onClick={() => {
-                  if (!isTauri()) return;
-                  void import("@tauri-apps/plugin-dialog").then(async ({ open }) => {
-                    const path = await open({ directory: true, title: "Abrir biblioteca" });
-                    if (typeof path === "string") await library.openLibrary(path);
-                  });
-                }}
-              >
-                Cambiar biblioteca…
-              </button>
-            </div>
-            {!isTauri() && <p className="muted">Solo en la app de escritorio</p>}
-            {isTauri() && library.usingMemory && <p className="muted">Esta sesión vive en memoria</p>}
           </Section>
           <Section id="settings-sober" title="Interfaz" hint="Cuánta magia se ve mientras trabajas.">
             <label className="check-row">

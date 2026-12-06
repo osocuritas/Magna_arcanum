@@ -1,0 +1,4 @@
+# Acceso a la biblioteca en local. Sin prefijo VITE_: solo los lee el Worker, nunca el navegador.
+AUTH_USER=
+AUTH_PASSWORD=
+AUTH_SECRET=

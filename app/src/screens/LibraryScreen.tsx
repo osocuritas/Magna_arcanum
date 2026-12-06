@@ -4,7 +4,6 @@ import { buildPdf } from "../export/pdf.ts";
 import { useDrafts } from "../library/DraftsContext.tsx";
 import { useLibrary } from "../library/LibraryContext.tsx";
 import { dataUrlToBytes } from "../library/repository.ts";
-import { exportFiles, isTauri } from "../library/tauri.ts";
 import { uniqueExportName } from "../model/geometry.ts";
 import { resolveCard } from "../model/resolve.ts";
 import type { Card } from "../model/types.ts";
@@ -175,13 +174,7 @@ export function LibraryScreen({ folderId, onFolderChange, onOpen, onCreate, init
         if (kind === "png") files.push({ name: `${uniqueExportName(card.name, card.id, used)}.png`, bytes: dataUrlToBytes(png) });
       }
       if (kind === "pdf") files.push({ name: "cartas.pdf", bytes: await buildPdf(pngs) });
-      if (isTauri()) {
-        const { open } = await import("@tauri-apps/plugin-dialog");
-        const dir = await open({ directory: true, title: "Carpeta de exportación" });
-        if (typeof dir === "string") await exportFiles(dir, files.map((file) => ({ name: file.name, bytes: Array.from(file.bytes) })));
-      } else {
-        for (const file of files) downloadBytes(file.bytes, file.name);
-      }
+      for (const file of files) downloadBytes(file.bytes, file.name);
     } finally {
       capture.clear();
       setBusy(false);

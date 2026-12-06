@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "magna-arcanum",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  // El plugin de Vite rellena assets.directory al compilar. El binding lo usa el Worker para servir la web.
+  "assets": { "binding": "ASSETS" },
+  // AUTH_USER, AUTH_PASSWORD y AUTH_SECRET son secretos: wrangler secret put <nombre>. En local se leen de .dev.vars.
+  "r2_buckets": [{ "binding": "LIBRARY", "bucket_name": "magna-arcanum-biblioteca" }]
+}

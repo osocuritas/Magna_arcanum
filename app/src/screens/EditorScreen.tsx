@@ -2,7 +2,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useCardCapture } from "../export/useCardCapture.tsx";
 import { useLibrary } from "../library/LibraryContext.tsx";
 import { dataUrlToBytes } from "../library/repository.ts";
-import { exportFiles, isTauri } from "../library/tauri.ts";
 import { CANVAS_W, clampSeparatorTop, defaultSeparatorTop, fillFraming, fitFraming, frameHeight, separatorLimits, uniqueExportName, zoomImage } from "../model/geometry.ts";
 import { resolveCard } from "../model/resolve.ts";
 import { defaultArmorStats } from "../model/armor.ts";
@@ -224,12 +223,7 @@ export function EditorScreen({ cardId, initialFolderId, typeId, onClose, onOpenC
     try {
       const png = await capture.capture(card, imageDataUrl);
       const name = `${uniqueExportName(card.name, card.id, new Set())}.png`;
-      const bytes = dataUrlToBytes(png);
-      if (isTauri()) {
-        const { open } = await import("@tauri-apps/plugin-dialog");
-        const dir = await open({ directory: true, title: "Carpeta de exportación" });
-        if (typeof dir === "string") await exportFiles(dir, [{ name, bytes: Array.from(bytes) }]);
-      } else downloadBytes(bytes, name);
+      downloadBytes(dataUrlToBytes(png), name);
     } finally {
       capture.clear();
     }

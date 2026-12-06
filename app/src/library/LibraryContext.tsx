@@ -5,16 +5,16 @@ import { normalizeCard, normalizeTier, normalizeType } from "../model/defaults.t
 import { clamp } from "../model/geometry.ts";
 import type { Adventurer, Card, CardType, ClassIdentity, CustomFont, Domain, Folder, Layout, LibrarySnapshot, Separator, Settings, Tier } from "../model/types.ts";
 import { BUILTIN_LOGOS, TIER_LOGOS } from "../pieces/catalog.ts";
-import { browserLibraryRoot, createHttpLibraryClient } from "./http.ts";
+import { closeSession, createHttpLibraryClient, openSession, sessionOpen } from "./http.ts";
 import { createMemoryClient, type LibraryClient } from "./memory.ts";
 import { bytesToDataUrl, cardImageRel, dataUrlToBytes, loadLibrary, portraitRel, saveJson } from "./repository.ts";
-import { createTauriClient, ensureDir, isTauri, loadLibraryPath, saveLibraryPath } from "./tauri.ts";
+
+type Access = "checking" | "login" | "open";
 
 interface LibraryApi {
   ready: boolean;
   error: string | null;
-  usingMemory: boolean;
-  rootLabel: string;
+  access: Access;
   snapshot: LibrarySnapshot;
   blobs: Record<string, string>;
   fontFamily: string;
@@ -43,10 +43,15 @@ interface LibraryApi {
   saveLayout: (layout: Layout) => Promise<void>;
   importLogo: (fileName: string, bytes: Uint8Array) => Promise<string>;
   importFont: (font: CustomFont, files: Array<{ rel: string; bytes: Uint8Array }>) => Promise<void>;
-  openLibrary: (path: string) => Promise<void>;
+  signIn: (user: string, password: string) => Promise<string | null>;
+  signOut: () => Promise<void>;
+  conflict: boolean;
+  reload: () => Promise<void>;
+  dismissConflict: () => void;
 }
 
 const LibraryContext = createContext<LibraryApi | null>(null);
+const SESSION_ENDED = "Tu sesión ha terminado. Vuelve a entrar.";
 
 function emptySnapshot(): LibrarySnapshot {
   return {
@@ -86,39 +91,47 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
   const blobsRef = useRef(blobs);
   const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [usingMemory, setUsingMemory] = useState(true);
-  const [rootLabel, setRootLabel] = useState("Sesión del navegador");
+  const [access, setAccess] = useState<Access>("checking");
+  const [conflict, setConflict] = useState(false);
 
-  const applyLoaded = async (client: LibraryClient, label: string, memory: boolean) => {
+  const applyLoaded = async (client: LibraryClient) => {
     clientRef.current = client;
     const loaded = await loadLibrary(client);
     setSnapshot(loaded.snapshot);
     setBlobs(loaded.blobs);
-    setUsingMemory(memory);
-    setRootLabel(label);
     setError(null);
+  };
+
+  const closeLibrary = (message: string | null) => {
+    clientRef.current = createMemoryClient();
+    snapshotRef.current = emptySnapshot();
+    setSnapshot(snapshotRef.current);
+    setBlobs({});
+    setError(message);
+    setConflict(false);
+    setAccess("login");
+  };
+
+  const openShared = async () => {
+    setAccess("open");
+    setConflict(false);
+    await applyLoaded(createHttpLibraryClient({
+      onSignedOut: () => closeLibrary(SESSION_ENDED),
+      onConflict: () => setConflict(true),
+    }));
   };
 
   useEffect(() => {
     let active = true;
     void (async () => {
       try {
-        if (isTauri()) {
-          let path = await loadLibraryPath();
-          if (!path) {
-            const { documentDir, join } = await import("@tauri-apps/api/path");
-            path = await join(await documentDir(), "Gran Arcanum");
-          }
-          await ensureDir(path);
-          await saveLibraryPath(path);
-          if (!active) return;
-          await applyLoaded(createTauriClient(path), path, false);
-        } else {
-          const root = await browserLibraryRoot();
-          if (!active) return;
-          if (root) await applyLoaded(createHttpLibraryClient(), root, false);
-          else await applyLoaded(createMemoryClient(), "Sesión del navegador", true);
-        }
+        const open = await sessionOpen().catch((caught: unknown) => {
+          setError(caught instanceof Error ? caught.message : "No se pudo abrir la biblioteca");
+          return false;
+        });
+        if (!active) return;
+        if (open) await openShared();
+        else setAccess("login");
       } catch (caught) {
         if (!active) return;
         setError(caught instanceof Error ? caught.message : "No se pudo abrir la biblioteca");
@@ -156,8 +169,7 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
     return {
       ready,
       error,
-      usingMemory,
-      rootLabel,
+      access,
       snapshot,
       blobs,
       fontFamily: font.family,
@@ -498,13 +510,37 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
         });
         replace((current) => ({ ...current, customFonts: fonts }));
       },
-      async openLibrary(path) {
-        await ensureDir(path);
-        await saveLibraryPath(path);
-        await applyLoaded(createTauriClient(path), path, false);
+      async signIn(user, password) {
+        const problem = await openSession(user, password);
+        if (problem) return problem;
+        setReady(false);
+        try {
+          await openShared();
+        } catch (caught) {
+          setError(caught instanceof Error ? caught.message : "No se pudo abrir la biblioteca");
+        } finally {
+          setReady(true);
+        }
+        return null;
+      },
+      async signOut() {
+        await closeSession();
+        closeLibrary(null);
+      },
+      conflict,
+      async reload() {
+        setConflict(false);
+        try {
+          await applyLoaded(clientRef.current);
+        } catch (caught) {
+          setError(caught instanceof Error ? caught.message : "No se pudo abrir la biblioteca");
+        }
+      },
+      dismissConflict() {
+        setConflict(false);
       },
     };
-  }, [blobs, error, font.family, font.warning, logoChoices, ready, rootLabel, snapshot, tierLogoChoices, usingMemory]);
+  }, [access, blobs, conflict, error, font.family, font.warning, logoChoices, ready, snapshot, tierLogoChoices]);
 
   return <LibraryContext.Provider value={api}>{children}</LibraryContext.Provider>;
 }

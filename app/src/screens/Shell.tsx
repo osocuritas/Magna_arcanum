@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
+import { LibraryConflict } from "../library/http.ts";
 import { useLibrary } from "../library/LibraryContext.tsx";
-import { isTauri } from "../library/tauri.ts";
 import { readableInk } from "../model/color.ts";
 import { Button } from "../ui/Button.tsx";
 import { CommandPalette, type PaletteCommand } from "../ui/CommandPalette.tsx";
@@ -10,6 +10,7 @@ import { Icon } from "../ui/icons.tsx";
 import { Divider } from "../ui/Ornament.tsx";
 import { useShortcut } from "../ui/shortcuts.ts";
 import { DomainTintContext } from "../ui/tint.tsx";
+import { useToast } from "../ui/Toast.tsx";
 import { AdventurersScreen } from "./AdventurersScreen.tsx";
 import { ClassesScreen } from "./ClassesScreen.tsx";
 import { NewCardDialog } from "./editor/NewCardDialog.tsx";
@@ -40,6 +41,7 @@ const RULES: Array<{ name: "templates" | "domains" | "classes" | "tiers"; label:
 
 export function Shell() {
   const library = useLibrary();
+  const toast = useToast();
   const [view, setView] = useState<View>({ name: "library" });
   const [libraryFolder, setLibraryFolder] = useState("all");
   const [libraryFocus, setLibraryFocus] = useState<{ key: number; typeId?: string; domainId?: string; classId?: string; tierId?: string } | null>(null);
@@ -84,32 +86,19 @@ export function Shell() {
   };
 
   useEffect(() => {
-    if (!isTauri()) return;
-    let unlisten: (() => void) | undefined;
-    let alive = true;
-    void import("@tauri-apps/api/window").then(async ({ getCurrentWindow }) => {
-      const current = getCurrentWindow();
-      const stop = await current.onCloseRequested((event) => {
-        const guard = guardRef.current;
-        if (!guard?.flush && !guard?.dirty) return;
-        event.preventDefault();
-        void (async () => {
-          await guard?.flush?.();
-          if (guardRef.current?.dirty) {
-            setPending(() => () => {
-              void current.destroy();
-            });
-            return;
-          }
-          await current.destroy();
-        })();
-      });
-      if (!alive) stop();
-      else unlisten = stop;
-    });
+    const onBeforeUnload = (event: BeforeUnloadEvent) => {
+      const guard = guardRef.current;
+      void guard?.flush?.();
+      if (guard?.dirty) event.preventDefault();
+    };
+    window.addEventListener("beforeunload", onBeforeUnload);
+    const onRejection = (event: PromiseRejectionEvent) => {
+      if (event.reason instanceof LibraryConflict) event.preventDefault();
+    };
+    window.addEventListener("unhandledrejection", onRejection);
     return () => {
-      alive = false;
-      unlisten?.();
+      window.removeEventListener("beforeunload", onBeforeUnload);
+      window.removeEventListener("unhandledrejection", onRejection);
     };
   }, []);
 
@@ -120,6 +109,9 @@ export function Shell() {
   }, { allowInField: true, enabled: view.name === "editor" && pending === null && !picking });
 
   const nav = (next: View) => requestLeave(() => setView(next));
+  const signOut = () => requestLeave(() => {
+    void library.signOut().catch((caught: unknown) => toast.show(caught instanceof Error ? caught.message : "No se pudo salir"));
+  });
   const commands: PaletteCommand[] = [
     { id: "go-library", group: "Ir a", label: "Biblioteca", run: () => nav({ name: "library" }) },
     { id: "go-adventurers", group: "Ir a", label: "Aventureros", run: () => nav({ name: "adventurers" }) },
@@ -192,6 +184,12 @@ export function Shell() {
                 <Icon name="settings" />
                 Configuración
               </button>
+              {library.access === "open" && (
+                <button type="button" onClick={signOut}>
+                  <Icon name="exit" />
+                  Salir
+                </button>
+              )}
             </div>
           </aside>
           <main>
@@ -249,11 +247,21 @@ export function Shell() {
                   const go = pending;
                   setPending(null);
                   go?.();
+                }).catch((error: unknown) => {
+                  if (!(error instanceof LibraryConflict)) toast.show(error instanceof Error ? error.message : "No se pudo guardar");
+                  setPending(null);
                 });
               }}
             >
               Guardar y salir
             </Button>
+          </div>
+        </Dialog>
+        <Dialog open={library.conflict} title="La biblioteca ha cambiado" onClose={() => library.dismissConflict()}>
+          <p>Alguien ha guardado este elemento mientras lo editabas. Recarga para ver la biblioteca actual. Lo que aún no habías guardado sigue en este navegador.</p>
+          <div className="dialog-actions">
+            <Button variant="ghost" onClick={() => library.dismissConflict()}>Cerrar</Button>
+            <Button variant="primary" onClick={() => void library.reload()}>Recargar</Button>
           </div>
         </Dialog>
       </GuardProvider>

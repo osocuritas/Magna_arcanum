@@ -3,7 +3,7 @@ import { defaultLayout, defaultSettings, normalizeCard, normalizeSeparator, norm
 import { SEEDED_ARMOR_TYPE_ID } from "../model/armor.ts";
 import { ARMOR_SEED, EQUIPMENT_SEED, seedEquipment, seedSeparators, seedTypes } from "../model/seed.ts";
 import type { Adventurer, Card, ClassIdentity, CustomFont, Domain, Folder, Layout, LibrarySnapshot, Separator, Settings, CardType, Tier } from "../model/types.ts";
-import type { LibraryClient } from "./memory.ts";
+import type { LibraryClient, LibraryPreload } from "./memory.ts";
 
 function mime(name: string): string {
   const ext = name.split(".").pop()?.toLowerCase();
@@ -118,40 +118,101 @@ export async function ensureArmorProfile(client: LibraryClient): Promise<void> {
   await saveJson(client, "seeds.json", { applied: [...applied, ARMOR_SEED] });
 }
 
-async function putBlob(blobs: Record<string, string>, client: LibraryClient, rel: string): Promise<void> {
-  const bytes = await client.readBytes(rel);
-  if (bytes) blobs[rel] = bytesToDataUrl(bytes, rel);
+function normalizeRel(rel: string): string {
+  return rel.replace(/\\/g, "/").replace(/^\/+/, "");
+}
+
+function namesIn(keys: Iterable<string>, rel: string): string[] {
+  const prefix = normalizeRel(rel).replace(/\/$/, "");
+  const names = new Set<string>();
+  for (const name of keys) {
+    if (!prefix) {
+      const head = name.split("/")[0];
+      if (head) names.add(head);
+      continue;
+    }
+    if (!name.startsWith(`${prefix}/`)) continue;
+    const head = name.slice(prefix.length + 1).split("/")[0];
+    if (head) names.add(head);
+  }
+  return [...names].sort((a, b) => a.localeCompare(b));
+}
+
+function withPreload(client: LibraryClient, loaded: LibraryPreload): LibraryClient {
+  const texts = { ...loaded.texts };
+  const keys = new Set(loaded.keys.map(normalizeRel));
+  return {
+    async readText(rel) {
+      return texts[normalizeRel(rel)] ?? null;
+    },
+    async writeText(rel, content) {
+      await client.writeText(rel, content);
+      const key = normalizeRel(rel);
+      texts[key] = content;
+      keys.add(key);
+    },
+    readBytes: (rel) => client.readBytes(rel),
+    async writeBytes(rel, content) {
+      await client.writeBytes(rel, content);
+      keys.add(normalizeRel(rel));
+    },
+    async remove(rel) {
+      await client.remove(rel);
+      const prefix = normalizeRel(rel).replace(/\/$/, "");
+      for (const key of [...keys]) {
+        if (key === prefix || key.startsWith(`${prefix}/`)) {
+          keys.delete(key);
+          delete texts[key];
+        }
+      }
+    },
+    list: async (rel) => namesIn(keys, rel),
+  };
+}
+
+async function mapPool<T>(items: readonly T[], limit: number, run: (item: T) => Promise<void>): Promise<void> {
+  if (items.length === 0) return;
+  let next = 0;
+  const worker = async () => {
+    while (next < items.length) {
+      const item = items[next];
+      next += 1;
+      await run(item);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, () => worker()));
 }
 
 export async function loadLibrary(client: LibraryClient): Promise<{ snapshot: LibrarySnapshot; blobs: Record<string, string> }> {
-  const types = (await client.list("card-types")).filter((name) => name.endsWith(".json"));
-  if (types.length === 0) await writeSeed(client);
-  await ensureEquipmentSeed(client);
-  await ensureArmorProfile(client);
-  const settings = (await readJson<Settings>(client, "settings.json")) ?? defaultSettings();
-  const layout = (await readJson<Layout>(client, "layout.json")) ?? defaultLayout();
-  const folders = (await readJson<{ folders: Folder[] }>(client, "folders.json"))?.folders ?? [];
-  const customFonts = (await readJson<{ fonts: CustomFont[] }>(client, "fonts/index.json"))?.fonts ?? [];
+  const source = client.preload ? withPreload(client, await client.preload()) : client;
+  const types = (await source.list("card-types")).filter((name) => name.endsWith(".json"));
+  if (types.length === 0) await writeSeed(source);
+  await ensureEquipmentSeed(source);
+  await ensureArmorProfile(source);
+  const settings = (await readJson<Settings>(source, "settings.json")) ?? defaultSettings();
+  const layout = (await readJson<Layout>(source, "layout.json")) ?? defaultLayout();
+  const folders = (await readJson<{ folders: Folder[] }>(source, "folders.json"))?.folders ?? [];
+  const customFonts = (await readJson<{ fonts: CustomFont[] }>(source, "fonts/index.json"))?.fonts ?? [];
   const snapshot: LibrarySnapshot = {
     settings,
     layout,
     folders,
-    domains: await readDir<Domain>(client, "domains"),
-    classes: await readDir<ClassIdentity>(client, "classes"),
-    tiers: (await readDir<Tier>(client, "tiers")).map(normalizeTier),
-    separators: (await readDir<Separator>(client, "separators")).map(normalizeSeparator),
-    cardTypes: (await readDir<CardType>(client, "card-types")).map(normalizeType),
-    adventurers: await readAdventurers(client),
-    cards: await readDir<Card>(client, "cards").then(async (listed) => {
+    domains: await readDir<Domain>(source, "domains"),
+    classes: await readDir<ClassIdentity>(source, "classes"),
+    tiers: (await readDir<Tier>(source, "tiers")).map(normalizeTier),
+    separators: (await readDir<Separator>(source, "separators")).map(normalizeSeparator),
+    cardTypes: (await readDir<CardType>(source, "card-types")).map(normalizeType),
+    adventurers: await readAdventurers(source),
+    cards: await readDir<Card>(source, "cards").then(async (listed) => {
       const cards: Card[] = [];
       for (const entry of listed) {
         if ("name" in entry && "typeId" in entry) cards.push(entry);
       }
       if (cards.length > 0) return cards.map(normalizeCard);
-      const folders = await client.list("cards");
+      const folders = await source.list("cards");
       const nested: Card[] = [];
       for (const folder of folders) {
-        const card = await readJson<Card>(client, `cards/${folder}/card.json`);
+        const card = await readJson<Card>(source, `cards/${folder}/card.json`);
         if (card) nested.push(card);
       }
       return nested.map(normalizeCard);
@@ -159,18 +220,23 @@ export async function loadLibrary(client: LibraryClient): Promise<{ snapshot: Li
     customFonts,
   };
   const blobs: Record<string, string> = {};
+  const rels: string[] = [];
   for (const card of snapshot.cards) {
     const rel = cardImageRel(card);
-    if (rel) await putBlob(blobs, client, rel);
+    if (rel) rels.push(rel);
   }
   for (const adventurer of snapshot.adventurers) {
     const rel = portraitRel(adventurer);
-    if (rel) await putBlob(blobs, client, rel);
+    if (rel) rels.push(rel);
   }
   for (const font of customFonts) {
-    for (const rel of Object.values(font.files)) if (rel) await putBlob(blobs, client, rel);
+    for (const rel of Object.values(font.files)) if (rel) rels.push(rel);
   }
-  for (const name of await client.list("logos")) await putBlob(blobs, client, `logos/${name}`);
+  for (const name of await source.list("logos")) rels.push(`logos/${name}`);
+  await mapPool(rels, 8, async (rel) => {
+    const bytes = await source.readBytes(rel);
+    if (bytes) blobs[rel] = bytesToDataUrl(bytes, rel);
+  });
   return { snapshot, blobs };
 }
 

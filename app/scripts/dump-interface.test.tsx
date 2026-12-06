@@ -13,7 +13,6 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const piecesDir = path.resolve(here, "../public/pieces");
 const cssPath = path.resolve(here, "../src/index.css");
 const outPath = path.resolve(here, "../../interfaz.html");
-const libraryLabel = "Documentos\\Gran Arcanum";
 
 const store = new Map<string, string>();
 const fetched: string[] = [];
@@ -134,7 +133,7 @@ function installFetch() {
       if (!fs.existsSync(file)) return new Response(`No está ${name}`, { status: 404 });
       return new Response(fs.readFileSync(file), { status: 200, headers: { "content-type": "image/svg+xml" } });
     }
-    if (url.pathname === "/__gran/root") return Response.json({ root: libraryLabel });
+    if (url.pathname === "/__gran/session") return Response.json({ open: true });
     const rel = url.searchParams.get("rel") ?? "";
     if (url.pathname === "/__gran/list") return Response.json(list(rel));
     if (url.pathname === "/__gran/text") {

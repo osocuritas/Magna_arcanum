@@ -30,6 +30,8 @@
   --radius: 12px;
   --ui: "Alegreya Sans", "Segoe UI", sans-serif;
   --display: "Alegreya SC", "Alegreya", serif;
+  --arcane: "Cinzel", "Alegreya SC", serif;
+  --logo-gold: invert(72%) sepia(70%) saturate(300%) brightness(0.85);
   --thumb: 200px;
   --amber: #e2b15a;
 }

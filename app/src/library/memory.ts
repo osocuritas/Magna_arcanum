@@ -1,3 +1,8 @@
+export interface LibraryPreload {
+  texts: Record<string, string>;
+  keys: string[];
+}
+
 export interface LibraryClient {
   readText(rel: string): Promise<string | null>;
   writeText(rel: string, content: string): Promise<void>;
@@ -5,6 +10,7 @@ export interface LibraryClient {
   writeBytes(rel: string, content: Uint8Array): Promise<void>;
   remove(rel: string): Promise<void>;
   list(rel: string): Promise<string[]>;
+  preload?(): Promise<LibraryPreload>;
 }
 
 function normalize(rel: string): string {

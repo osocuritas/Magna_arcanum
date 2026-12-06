@@ -1,3 +1,5 @@
+import logoUrl from "../assets/magna-arcanum.png";
+
 export function Sigil({ size = 28 }: { size?: number }) {
   const marks = [0, 45, 90, 135, 180, 225, 270, 315];
   return (
@@ -16,8 +18,8 @@ export function Sigil({ size = 28 }: { size?: number }) {
 export function Wordmark() {
   return (
     <div className="wordmark">
-      <Sigil />
-      <span>Gran Arcanum</span>
+      <img className="wordmark-logo" src={logoUrl} alt="" />
+      <span>Magna Arcanum</span>
     </div>
   );
 }

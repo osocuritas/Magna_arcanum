@@ -1,9 +1,9 @@
 import { ICONS, type IconName } from "./iconData.ts";
 
-export type AnyIcon = IconName | "duplicate" | "more" | "grip";
+export type AnyIcon = IconName | "duplicate" | "more" | "grip" | "exit";
 
 export function Icon({ name, size = 18 }: { name: AnyIcon; size?: number }) {
-  if (name === "duplicate" || name === "more" || name === "grip") return <LocalIcon name={name} size={size} />;
+  if (name === "duplicate" || name === "more" || name === "grip" || name === "exit") return <LocalIcon name={name} size={size} />;
   const icon = ICONS[name];
   return (
     <svg className="icon" viewBox="0 0 512 512" width={size} height={size} aria-hidden="true">
@@ -14,7 +14,15 @@ export function Icon({ name, size = 18 }: { name: AnyIcon; size?: number }) {
   );
 }
 
-function LocalIcon({ name, size }: { name: "duplicate" | "more" | "grip"; size: number }) {
+function LocalIcon({ name, size }: { name: "duplicate" | "more" | "grip" | "exit"; size: number }) {
+  if (name === "exit") {
+    return (
+      <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden="true">
+        <path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M14 8l4 4-4 4M18 12H9" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    );
+  }
   if (name === "more") {
     return (
       <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden="true">

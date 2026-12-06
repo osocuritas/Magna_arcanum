@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useDrafts } from "../../library/DraftsContext.tsx";
+import { LibraryConflict } from "../../library/http.ts";
 import { useLibrary } from "../../library/LibraryContext.tsx";
 import { cardImageRel } from "../../library/repository.ts";
 import { emptyBlocks, normalizeCard } from "../../model/defaults.ts";
@@ -134,6 +135,9 @@ export function useCardEditor({ cardId, initialFolderId, typeId }: UseCardEditor
       baselineRef.current = sig;
       setBaseline(sig);
       return true;
+    } catch (error) {
+      if (error instanceof LibraryConflict) return false;
+      throw error;
     } finally {
       setSaving(false);
     }

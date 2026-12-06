@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ARMOR_SEED, EQUIPMENT_SEED, SEED_IDS, seedEquipment } from "../model/seed.ts";
-import { createMemoryClient } from "./memory.ts";
+import { createMemoryClient, type LibraryClient } from "./memory.ts";
 import { loadLibrary } from "./repository.ts";
 
 const EQUIPMENT_NAMES = ["Arma", "Armadura", "Consumible", "Objeto"];
@@ -88,6 +88,41 @@ describe("semilla de equipo", () => {
     await client.remove(`card-types/${SEED_IDS.typeArmor}.json`);
     const second = await loadLibrary(client);
     expect(second.snapshot.cardTypes.some((type) => type.id === SEED_IDS.typeArmor)).toBe(false);
+  });
+
+  it("carga una biblioteca precargada sin leer cada fichero", async () => {
+    const files: Record<string, string> = {
+      "card-types/viejo.json": JSON.stringify(oldType()),
+    };
+    let directReads = 0;
+    const client: LibraryClient = {
+      async preload() {
+        return { texts: { ...files }, keys: Object.keys(files) };
+      },
+      async readText() {
+        directReads += 1;
+        return null;
+      },
+      async list() {
+        directReads += 1;
+        return [];
+      },
+      async readBytes() {
+        return null;
+      },
+      async writeText(rel, content) {
+        files[rel] = content;
+      },
+      async writeBytes() {},
+      async remove(rel) {
+        delete files[rel];
+      },
+    };
+
+    const loaded = await loadLibrary(client);
+    expect(directReads).toBe(0);
+    expect(loaded.snapshot.cardTypes.map((type) => type.name).sort()).toEqual(["Arma", "Armadura", "Consumible", "Objeto", "Viejo"]);
+    expect(files["seeds.json"]).toContain(EQUIPMENT_SEED);
   });
 
   it("no duplica un tipo que ya se llama Arma", async () => {
